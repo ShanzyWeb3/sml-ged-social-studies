@@ -1,0 +1,1888 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>SML • Social Studies Workshop</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#162e46;background:#f1f5f8;font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}button,textarea,select,input{font:inherit;color:inherit}button,select{cursor:pointer;background:white;border:1px solid #b4c6d3;border-radius:7px;font-weight:550;padding:9px 15px;font-size:14px}button:disabled{opacity:.44;cursor:default}button:hover:not(:disabled){box-shadow:0 0 0 2px #90cbd0}header,footer{background:#10385a;color:white}header>div,nav,main,footer>div{width:min(1360px,95%);margin:auto}header>div,nav,footer>div,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header>div,footer>div{padding:13px 0}header button,footer button{background:transparent;color:white;border-color:#7891a6}header b{font-size:18px}header strong{border:1px solid #9ab8cb;padding:3px 8px;letter-spacing:2px;border-radius:3px}.space{flex:1}nav{padding:14px 0}nav button{background:none;border-color:transparent;color:#456078}nav .on,.primary{background:#056765;color:white;border-color:#056765}.track{height:5px;background:#d3e0e7}.track div{height:100%;background:#13a69b}main{background:white;border:1px solid #d4dfe6;border-radius:10px;display:grid;grid-template-columns:1fr 1fr;margin-top:20px;margin-bottom:96px;min-height:calc(100vh - 250px)}article,aside{padding:clamp(18px,2.35vw,36px);min-width:0}article{border-right:1px solid #ccdbe3}article p{font:1.13em/1.63 Georgia,serif;color:#243c50}h1{font: bold 1.78em/1.18 Georgia;margin:12px 0}h2{font-size:1.22em;line-height:1.38;margin:15px 0 20px}small,.muted{font-size:13px;color:#4d6579}.tag{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:#076b68}figure{margin:18px 0;border:1px solid #d7e3eb;padding:16px;border-radius:8px}figcaption{font-weight:600;margin-bottom:14px}svg{width:100%;display:block}table{border-collapse:collapse;width:100%;font-size:.92em}th{background:#e1edf5}td,th{text-align:right;padding:10px 6px;border-bottom:1px solid #dfe8ef}td:first-child,th:first-child{text-align:left}.opt{display:flex;align-items:center;gap:12px;margin-bottom:10px;width:100%;text-align:left;font-size:1em;font-weight:400;padding:14px;border-color:#c4d1dd;opacity:1!important}.opt b{display:grid;place-items:center;border-radius:50%;border:1px solid #9db2c4;min-width:31px;height:31px;font-size:14px}.sel{background:#edf6ff;border-color:#286eaa}.sel b{background:#175b92;color:white}.yes,.feedback{border-color:#158279;background:#e7f6f1}.no{background:#fff1ea;border-color:#bf5f31}.feedback{padding:16px;margin-top:14px;border-left:4px solid #00776e;border-radius:5px}.feedback p{margin:10px 0}summary{cursor:pointer;font-weight:600;padding:9px 0;font-size:14px}textarea{width:100%;padding:12px;border:1px solid #b9cfda;border-radius:6px}footer{position:fixed;width:100%;bottom:0;z-index:3}footer .primary{background:#ffcf83;color:#173552;border-color:#ffcf83}.flag{background:#fff1d3;color:#714400}dialog{border:0;border-radius:12px;width:min(94vw,615px);padding:22px;color:inherit}dialog::backdrop{background:#09273e85}dialog button.jump{display:block;text-align:left;width:100%;margin:6px 0}#calc{position:fixed;right:3vw;top:75px;width:264px;background:white;box-shadow:0 4px 45px #1235;border:1px solid #adc5d3;border-radius:10px;padding:14px;z-index:6}#calc section{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}output{display:block;text-align:right;font-size:23px;overflow-wrap:anywhere;padding:10px}mark{background:#ffe296}details{margin:10px 0}#notice{color:#ffdf9d;font-size:12px}.big main{font-size:19px}
+@media(max-width:800px){main{grid-template-columns:100%;margin-top:10px;margin-bottom:120px}article{border:0;border-bottom:1px solid #d1dee6}nav{gap:3px}nav button,header button,footer button{font-size:13px;padding:8px}header b{font-size:15px}footer>div{gap:5px}.wide{display:none}figure{padding:8px}table{font-size:12px}th,td{padding:9px 3px}header>div{gap:6px}nav .muted{width:100%}h1{font-size:24px}}
+</style>
+<header><div><a href="./" style="color:white;text-decoration:none" aria-label="Return to all GED practice"><strong>SML</strong></a><b>Social Studies <span class=wide>· Guided practice</span></b><span class=space></span><button onclick="document.body.classList.toggle('big')" aria-label="Change text size">Aa</button><button onclick="calc.hidden=!calc.hidden">Calculator</button><a href="./" style="color:white;font-size:14px">All tests</a><button onclick="review()">Review</button></div></header>
+<nav></nav><div class=track><div id=bar></div></div><main></main><footer><div></div></footer><dialog id=panel></dialog><div hidden id=calc><div class=row><b>Calculator</b><span class=space></span><button onclick="calc.hidden=true">Close</button></div><output>0</output><section></section></div>
+<script>
+const bank=[
+ {
+  "title": "Veterans returning to school",
+  "kind": "bar",
+  "body": "A veterans’ office counts each participant once, according to the first benefit used. A legislator wants the gap between college and job training reported in millions.~Participation records do not include follow-up interviews or earnings data. A committee is considering using the figures to evaluate the program’s success in preparing veterans for civilian work.~The three categories include all participants in the reporting year. Each bar gives a count of people. The office uses one million to mean 1,000,000 people.",
+  "label": "People by first benefit",
+  "rows": [
+   [
+    "College",
+    "1620000"
+   ],
+   [
+    "Job training",
+    "970000"
+   ],
+   [
+    "Other",
+    "410000"
+   ]
+  ],
+  "q": "By how many millions did the number of veterans who used college benefits first exceed the number who used job training first?",
+  "choices": [
+   "2.59",
+   "0.065",
+   "0.65",
+   "1.21"
+  ],
+  "correct": 2,
+  "why": "Subtract 970,000 from 1,620,000 to get 650,000 people. Divide by 1,000,000 to get 0.65. Choice B moves the decimal one place too far. Choice A adds the two groups. Choice D subtracts the “Other” category instead of job training.",
+  "clue": "by how many millions • exceed",
+  "oral": [
+   "How would you write 0.08 million as a count?",
+   "80,000. Multiply by one million. Ask her to point to the unit before doing the conversion."
+  ]
+ },
+ {
+  "title": "Veterans returning to school",
+  "kind": "bar",
+  "body": "A veterans’ office counts each participant once, according to the first benefit used. A legislator wants the gap between college and job training reported in millions.~Participation records do not include follow-up interviews or earnings data. A committee is considering using the figures to evaluate the program’s success in preparing veterans for civilian work.~The three categories include all participants in the reporting year. Each bar gives a count of people. The office uses one million to mean 1,000,000 people.",
+  "label": "People by first benefit",
+  "rows": [
+   [
+    "College",
+    "1620000"
+   ],
+   [
+    "Job training",
+    "970000"
+   ],
+   [
+    "Other",
+    "410000"
+   ]
+  ],
+  "q": "Which statement about all participants is justified?",
+  "choices": [
+   "College drew twice as many as training.",
+   "More than one third of participants chose job training.",
+   "The figures show that college raised wages.",
+   "A majority entered college."
+  ],
+  "correct": 3,
+  "why": "The total is 3 million. Half is 1.5 million and 1.62 million exceeds it. Choice A would require 1.94 million. Choice C needs later earnings, which the office never measured. For choice B, one third of three million is one million. Training is 30,000 below that.",
+  "clue": "majority • first benefit",
+  "oral": [
+   "How would you write 0.08 million as a count?",
+   "80,000. Multiply by one million. Ask her to point to the unit before doing the conversion."
+  ]
+ },
+ {
+  "title": "A shrinking share",
+  "kind": "line",
+  "body": "The line tracks the percentage of a city’s budget allocated to clean water. The total budget rose from $20 million in 2017 to $30 million in 2018. An editorial claims that the city allocated fewer dollars on water.~The budget office distinguishes funds set aside at the start of each year from actual payments reported after the accounts close.~The budget office reports changes in shares in percentage points and calculates dollar allocations from the budget for the corresponding year.",
+  "label": "Water allocation (% of budget)",
+  "rows": [
+   [
+    "2015",
+    "18"
+   ],
+   [
+    "2016",
+    "22"
+   ],
+   [
+    "2017",
+    "36"
+   ],
+   [
+    "2018",
+    "27"
+   ]
+  ],
+  "q": "How large was the decline in the water allocation share from 2017 to 2018, in percentage points?",
+  "choices": [
+   "9",
+   "25",
+   "27",
+   "7"
+  ],
+  "correct": 0,
+  "why": "Subtract the two plotted percentages, 36 minus 27. Choice B gives the relative decline, 9 divided by 36, expressed as a percent. Choice C gives the ending share. For choice D, that is the drop to 29%, but the ending value is 27%.",
+  "clue": "from 2017 to 2018 • percentage points",
+  "oral": [
+   "Could a rising share still mean fewer dollars?",
+   "Yes. Half of $100 is $50, while 60% of $50 is only $30. Ask her to change the base."
+  ]
+ },
+ {
+  "title": "A shrinking share",
+  "kind": "line",
+  "body": "The line tracks the percentage of a city’s budget allocated to clean water. The total budget rose from $20 million in 2017 to $30 million in 2018. An editorial claims that the city allocated fewer dollars on water.~The budget office distinguishes funds set aside at the start of each year from actual payments reported after the accounts close.~The budget office reports changes in shares in percentage points and calculates dollar allocations from the budget for the corresponding year.",
+  "label": "Water allocation (% of budget)",
+  "rows": [
+   [
+    "2015",
+    "18"
+   ],
+   [
+    "2016",
+    "22"
+   ],
+   [
+    "2017",
+    "36"
+   ],
+   [
+    "2018",
+    "27"
+   ]
+  ],
+  "q": "Which comparison of the 2017 and 2018 allocations is supported by both sources?",
+  "choices": [
+   "The allocation fell by $0.9 million.",
+   "The allocation grew by $0.9 million.",
+   "It proves spending fell by 25%.",
+   "The allocation grew by $2.7 million."
+  ],
+  "correct": 1,
+  "why": "Multiply each share by its own budget. The amounts are $7.2 million and $8.1 million. Choice A reverses the direction. Choice C confuses the fall in share with spending.  For choice D, that applies the 9-point gap to the new budget, ignoring the change in the base.",
+  "clue": "total budget • allocated",
+  "oral": [
+   "Could a rising share still mean fewer dollars?",
+   "Yes. Half of $100 is $50, while 60% of $50 is only $30. Ask her to change the base."
+  ]
+ },
+ {
+  "title": "Registration and education",
+  "kind": "bar",
+  "body": "A survey records registration among eligible adults in each education group. It gives no group sizes. A campaign manager says the degree group supplied the largest number of actual voters.~Respondents reported their highest completed level of education and whether they were registered at the time of the survey. They were not asked how they voted.~Each percentage uses the number of eligible adults in that education group as its base. The four groups are shown in order of educational attainment.",
+  "label": "Registered within each group (%)",
+  "rows": [
+   [
+    "No diploma",
+    "48"
+   ],
+   [
+    "High school",
+    "60"
+   ],
+   [
+    "Some college",
+    "72"
+   ],
+   [
+    "Degree",
+    "84"
+   ]
+  ],
+  "q": "Which statement can the graph support?",
+  "choices": [
+   "More schooling caused registration.",
+   "Each successive education group has a higher registration rate.",
+   "Degree holders cast the most ballots.",
+   "The two groups with the highest rates account for most registrations."
+  ],
+  "correct": 1,
+  "why": "The percentages climb from 48 to 84. Choice C needs both group sizes and actual turnout. Choice A assumes education caused the pattern, although other factors could differ across groups. For choice D, shares of all registrants depend on group sizes.",
+  "clue": "rate • within each group",
+  "oral": [
+   "What would show whether registered people actually voted?",
+   "Turnout records for the same groups. Registration shows a step before voting."
+  ]
+ },
+ {
+  "title": "Registration and education",
+  "kind": "bar",
+  "body": "A survey records registration among eligible adults in each education group. It gives no group sizes. A campaign manager says the degree group supplied the largest number of actual voters.~Respondents reported their highest completed level of education and whether they were registered at the time of the survey. They were not asked how they voted.~Each percentage uses the number of eligible adults in that education group as its base. The four groups are shown in order of educational attainment.",
+  "label": "Registered within each group (%)",
+  "rows": [
+   [
+    "No diploma",
+    "48"
+   ],
+   [
+    "High school",
+    "60"
+   ],
+   [
+    "Some college",
+    "72"
+   ],
+   [
+    "Degree",
+    "84"
+   ]
+  ],
+  "q": "Suppose 200 degree holders and 400 high school graduates were surveyed. Which group had more registered adults?",
+  "choices": [
+   "Degree holders by 72",
+   "High school graduates by 72",
+   "Degree holders by 24",
+   "High school graduates by 200"
+  ],
+  "correct": 1,
+  "why": "Compute 0.84 × 200 = 168 and 0.60 × 400 = 240. The gap is 72. Choice C subtracts the rates. Choice D subtracts the group sizes before accounting for registration. For choice A, the smaller group has the higher rate but fewer registered adults.",
+  "clue": "registered adults • 200 and 400",
+  "oral": [
+   "What would show whether registered people actually voted?",
+   "Turnout records for the same groups. Registration shows a step before voting."
+  ]
+ },
+ {
+  "title": "A factory near the port",
+  "kind": "table",
+  "body": "A manufacturer employs 15 people for 40 hours each week. Every employee receives the listed rate. Freight is charged once per site each week. All other costs are equal.~One adviser favors the smallest wage bill. A second favors the smallest freight bill. The owner wants to consider both expenses before committing to a lease.",
+  "label": "Proposed weekly operation",
+  "rows": [
+   [
+    "Site",
+    "Hourly pay",
+    "Weekly freight"
+   ],
+   [
+    "Coast",
+    "$9.00",
+    "$950"
+   ],
+   [
+    "Central",
+    "$9.50",
+    "$420"
+   ],
+   [
+    "Inland",
+    "$8.50",
+    "$1200"
+   ]
+  ],
+  "q": "Which conclusion follows when both expenses are included in the weekly operating cost?",
+  "choices": [
+   "Coast costs $50 less than Inland.",
+   "Inland and Coast have identical costs.",
+   "Central costs $180 less than Inland.",
+   "Inland costs $180 less than Central."
+  ],
+  "correct": 2,
+  "why": "Multiply each wage by 600 hours and add freight once. Inland costs $6,300, Central $6,120 and Coast $6,350. Central saves $180 over Inland. Coast costs $50 more than Inland, even though its freight charge is lower.",
+  "clue": "15 people • 40 hours • once per site",
+  "oral": [
+   "If the factory doubled its workforce, would every cost double?",
+   "Only labor must double under the stated rates. Weekly freight is listed per site."
+  ]
+ },
+ {
+  "title": "A factory near the port",
+  "kind": "table",
+  "body": "A manufacturer employs 15 people for 40 hours each week. Every employee receives the listed rate. Freight is charged once per site each week. All other costs are equal.~One adviser favors the smallest wage bill. A second favors the smallest freight bill. The owner wants to consider both expenses before committing to a lease.",
+  "label": "Proposed weekly operation",
+  "rows": [
+   [
+    "Site",
+    "Hourly pay",
+    "Weekly freight"
+   ],
+   [
+    "Coast",
+    "$9.00",
+    "$950"
+   ],
+   [
+    "Central",
+    "$9.50",
+    "$420"
+   ],
+   [
+    "Inland",
+    "$8.50",
+    "$1200"
+   ]
+  ],
+  "q": "Inland negotiates a $200 weekly freight discount. What changes?",
+  "choices": [
+   "Inland now costs $200 less than Central.",
+   "Inland now costs $20 less than Central.",
+   "Central still leads by $180.",
+   "Central still leads by $20."
+  ],
+  "correct": 1,
+  "why": "Inland falls to $6,100 against Central’s $6,120. Choice C retains the old difference. Choice A uses the size of the discount without first closing the $180 gap. For choice D, subtract the extra discount from Inland’s cost. The advantage changes hands.",
+  "clue": "discount • less than Central",
+  "oral": [
+   "If the factory doubled its workforce, would every cost double?",
+   "Only labor must double under the stated rates. Weekly freight is listed per site."
+  ]
+ },
+ {
+  "title": "Observation time",
+  "kind": "table",
+  "body": "Surveyors revisit the same marshes. A reporter claims both populations grew because both totals rose. The researchers first compare sightings per observer hour.~The team used the same recording procedure at the same locations. A sighting is recorded whenever an animal is observed, even if it was seen on a previous visit.~The observation periods are listed in chronological order. For this comparison, spring is the first survey and autumn the second.",
+  "label": "Marsh survey",
+  "rows": [
+   [
+    "Season",
+    "Hours",
+    "Birds",
+    "Reptiles"
+   ],
+   [
+    "Spring",
+    "15",
+    "75",
+    "30"
+   ],
+   [
+    "Autumn",
+    "30",
+    "120",
+    "75"
+   ]
+  ],
+  "q": "Which sighting rate increased?",
+  "choices": [
+   "Reptiles only",
+   "Both groups",
+   "Neither group",
+   "Birds only"
+  ],
+  "correct": 0,
+  "why": "Birds go from 75 ÷ 15 = 5 to 120 ÷ 30 = 4. Reptiles go from 2 to 2.5. Choice B follows totals despite doubled observation time. Choice D mistakes the higher bird rate for a rising rate. For choice C, reptiles rose from two to two and a half sightings per hour.",
+  "clue": "per observer hour",
+  "oral": [
+   "If sightings and hours both triple, what happens to the rate?",
+   "It stays the same. Tripling both parts of the fraction leaves the quotient unchanged."
+  ]
+ },
+ {
+  "title": "Observation time",
+  "kind": "table",
+  "body": "Surveyors revisit the same marshes. A reporter claims both populations grew because both totals rose. The researchers first compare sightings per observer hour.~The team used the same recording procedure at the same locations. A sighting is recorded whenever an animal is observed, even if it was seen on a previous visit.~The observation periods are listed in chronological order. For this comparison, spring is the first survey and autumn the second.",
+  "label": "Marsh survey",
+  "rows": [
+   [
+    "Season",
+    "Hours",
+    "Birds",
+    "Reptiles"
+   ],
+   [
+    "Spring",
+    "15",
+    "75",
+    "30"
+   ],
+   [
+    "Autumn",
+    "30",
+    "120",
+    "75"
+   ]
+  ],
+  "q": "Which revision of the reporter’s claim is supported by the change from spring to autumn?",
+  "choices": [
+   "The reptile population grew exactly 25%.",
+   "Bird sightings per hour fell by 25%.",
+   "Bird sightings per hour fell 50%.",
+   "Reptile sightings per hour rose 25%."
+  ],
+  "correct": 3,
+  "why": "The increase of 0.5 divided by the original 2 is 25%. Choice A treats observations as a complete population count. Choice C should be 1 divided by 5, a 20% drop. For choice B, the decline is one from a base of five, or 20%. Dividing by the ending value of four produces 25%.",
+  "clue": "sightings • most defensible",
+  "oral": [
+   "If sightings and hours both triple, what happens to the rate?",
+   "It stays the same. Tripling both parts of the fraction leaves the quotient unchanged."
+  ]
+ },
+ {
+  "title": "Senate consent",
+  "kind": "table",
+  "body": "Article II requires “two thirds of the Senators present” to concur in a treaty. Each session has a quorum. Treat these as separate votes on different treaties.~The clerk records attendance separately for each session. Once debate closes, the presiding officer compares the votes cast in favor with the constitutional requirement.~All senators present cast either a vote in favor or a vote in opposition. A treaty meets the requirement when support reaches at least the specified fraction of those present.",
+  "label": "Treaty votes",
+  "rows": [
+   [
+    "Session",
+    "Present",
+    "In favor"
+   ],
+   [
+    "Monday",
+    "84",
+    "55"
+   ],
+   [
+    "Tuesday",
+    "90",
+    "60"
+   ],
+   [
+    "Friday",
+    "87",
+    "57"
+   ]
+  ],
+  "q": "Which session or sessions secured the constitutionally required consent?",
+  "choices": [
+   "Tuesday",
+   "Friday",
+   "Monday and Friday only",
+   "Monday"
+  ],
+  "correct": 0,
+  "why": "The minimums are 56, 60 and 58 in date order. Tuesday reaches 60 exactly. Friday and Monday both miss by one. A simple majority is insufficient. For choice C, both clear a simple majority and fall short of the two-thirds threshold.",
+  "clue": "two thirds • senators present",
+  "oral": [
+   "What if 60 of 93 senators present support a treaty?",
+   "Two thirds of 93 is 62. The vote falls two short. Ask her to explain the choice of 93."
+  ]
+ },
+ {
+  "title": "Senate consent",
+  "kind": "table",
+  "body": "Article II requires “two thirds of the Senators present” to concur in a treaty. Each session has a quorum. Treat these as separate votes on different treaties.~The clerk records attendance separately for each session. Once debate closes, the presiding officer compares the votes cast in favor with the constitutional requirement.~All senators present cast either a vote in favor or a vote in opposition. A treaty meets the requirement when support reaches at least the specified fraction of those present.",
+  "label": "Treaty votes",
+  "rows": [
+   [
+    "Session",
+    "Present",
+    "In favor"
+   ],
+   [
+    "Monday",
+    "84",
+    "55"
+   ],
+   [
+    "Tuesday",
+    "90",
+    "60"
+   ],
+   [
+    "Friday",
+    "87",
+    "57"
+   ]
+  ],
+  "q": "Suppose three opponents leave before a new vote on Monday. All other senators vote as before. How does the result compare with the new threshold?",
+  "choices": [
+   "It reaches exactly the minimum.",
+   "It passes by three above the minimum.",
+   "It passes by one vote above the minimum.",
+   "It fails because 56 are still needed."
+  ],
+  "correct": 2,
+  "why": "There are 81 present, so 54 are needed. The 55 supporters exceed that by one. Choice D keeps the old denominator. Choice B confuses the decrease in attendance with the margin. For choice A, 54 would be exactly the minimum. Support remains at 55.",
+  "clue": "three opponents leave • all other senators vote as before",
+  "oral": [
+   "What if 60 of 93 senators present support a treaty?",
+   "Two thirds of 93 is 62. The vote falls two short. Ask her to explain the choice of 93."
+  ]
+ },
+ {
+  "title": "Seats and residents",
+  "kind": "table",
+  "body": "Each district elects one representative. The legislature may move a precinct from East to West. Its sole goal is equal population per representative. A critic demands equal numbers of ballots.~The critic argues that a representative elected by fewer voters would have a weaker mandate. No new seats are available, and North will retain its present boundaries.~Assume that all residents of a transferred precinct will count toward the population of their new district and will no longer count toward their former district.",
+  "label": "Districts before a boundary change",
+  "rows": [
+   [
+    "District",
+    "Residents",
+    "Ballots"
+   ],
+   [
+    "East",
+    "540000",
+    "198000"
+   ],
+   [
+    "West",
+    "460000",
+    "176000"
+   ],
+   [
+    "North",
+    "500000",
+    "210000"
+   ]
+  ],
+  "q": "How many residents must transfer from East to West to meet the stated objective?",
+  "choices": [
+   "22,000",
+   "20,000",
+   "80,000",
+   "40,000"
+  ],
+  "correct": 3,
+  "why": "The gap is 80,000. Moving 40,000 cuts East and raises West by the same amount. Choice C swaps the imbalance. Choice A is the difference in ballots. Choice B halves the distance between East and the target a second time.",
+  "clue": "equal population • move",
+  "oral": [
+   "What if a fourth district had twice as many residents and two seats?",
+   "Compare residents per seat. Double the population divided by double the seats gives the same representation."
+  ]
+ },
+ {
+  "title": "Seats and residents",
+  "kind": "table",
+  "body": "Each district elects one representative. The legislature may move a precinct from East to West. Its sole goal is equal population per representative. A critic demands equal numbers of ballots.~The critic argues that a representative elected by fewer voters would have a weaker mandate. No new seats are available, and North will retain its present boundaries.~Assume that all residents of a transferred precinct will count toward the population of their new district and will no longer count toward their former district.",
+  "label": "Districts before a boundary change",
+  "rows": [
+   [
+    "District",
+    "Residents",
+    "Ballots"
+   ],
+   [
+    "East",
+    "540000",
+    "198000"
+   ],
+   [
+    "West",
+    "460000",
+    "176000"
+   ],
+   [
+    "North",
+    "500000",
+    "210000"
+   ]
+  ],
+  "q": "Which finding after the transfer would demonstrate that the legislature missed its stated objective?",
+  "choices": [
+   "The districts differ in land area.",
+   "West has a lower percentage of eligible voters than East.",
+   "North still records the most ballots.",
+   "A corrected count puts West at 510,000 and East at 490,000."
+  ],
+  "correct": 3,
+  "why": "Each district has one seat. Unequal corrected populations directly violate the rule. Choice C measures participation and Choice A measures physical size, neither of which defines success here. For choice B, eligibility does not change the number of residents per seat.",
+  "clue": "sole goal • equal population per representative",
+  "oral": [
+   "What if a fourth district had twice as many residents and two seats?",
+   "Compare residents per seat. Double the population divided by double the seats gives the same representation."
+  ]
+ },
+ {
+  "title": "Where the water goes",
+  "kind": "pie",
+  "body": "A region withdrew 240 million gallons in one day. A farm association argues that irrigation accounts for a majority of withdrawals and that every gallon used on farms reaches food crops.~The water office groups users by economic sector. It has no separate records for livestock, processing or individual crops.",
+  "label": "Shares of total withdrawals",
+  "rows": [
+   [
+    "Farms",
+    "55"
+   ],
+   [
+    "Homes",
+    "25"
+   ],
+   [
+    "Industry",
+    "15"
+   ],
+   [
+    "Other",
+    "5"
+   ]
+  ],
+  "q": "How many million gallons went to homes and industry together?",
+  "choices": [
+   "96",
+   "132",
+   "40",
+   "60"
+  ],
+  "correct": 0,
+  "why": "Combine 25% and 15% to get 40%. Multiply 0.40 by 240 to get 96. Choice C is the percent. Choice B is the volume for farms. For choice D, that counts only homes.",
+  "clue": "homes and industry • million gallons",
+  "oral": [
+   "Why can a sector share fail to show how water is used?",
+   "The sector names the user. More detailed records are needed to distinguish irrigation from other farm uses."
+  ]
+ },
+ {
+  "title": "Where the water goes",
+  "kind": "pie",
+  "body": "A region withdrew 240 million gallons in one day. A farm association argues that irrigation accounts for a majority of withdrawals and that every gallon used on farms reaches food crops.~The water office groups users by economic sector. It has no separate records for livestock, processing or individual crops.",
+  "label": "Shares of total withdrawals",
+  "rows": [
+   [
+    "Farms",
+    "55"
+   ],
+   [
+    "Homes",
+    "25"
+   ],
+   [
+    "Industry",
+    "15"
+   ],
+   [
+    "Other",
+    "5"
+   ]
+  ],
+  "q": "Which conclusion is supported by the sector breakdown alone?",
+  "choices": [
+   "Irrigation is the only use of farm water.",
+   "Farms account for more than half of withdrawals.",
+   "All farm water reaches food crops.",
+   "All nonfarm withdrawals are used by homes and industry."
+  ],
+  "correct": 1,
+  "why": "Farms account for 55%, above half. The chart does not identify specific farm uses or crop types. Homes and industry account for only 40% of all withdrawals. The remaining 5% falls under other uses.",
+  "clue": "from the chart alone • farms",
+  "oral": [
+   "Why can a sector share fail to show how water is used?",
+   "The sector names the user. More detailed records are needed to distinguish irrigation from other farm uses."
+  ]
+ },
+ {
+  "title": "Traffic at rush hour",
+  "kind": "table",
+  "body": "A transportation office counted vehicles during equal intervals on three days. The council wants to target the hour with the greatest mean count. A resident points instead to the largest single observation.~The resident argues that the single busiest observation shows when congestion is most likely to occur. The council has asked its analyst to apply the original averaging rule consistently.~Each observation covers one hour. For each time slot, the office gives equal weight to each of the three daily counts.",
+  "label": "Vehicles per observation interval",
+  "rows": [
+   [
+    "Time",
+    "Mon",
+    "Tue",
+    "Wed"
+   ],
+   [
+    "4 pm",
+    "180",
+    "210",
+    "210"
+   ],
+   [
+    "5 pm",
+    "240",
+    "180",
+    "210"
+   ],
+   [
+    "6 pm",
+    "170",
+    "260",
+    "170"
+   ]
+  ],
+  "q": "Which time should the council select under its stated criterion?",
+  "choices": [
+   "5 pm, with 210 vehicles",
+   "4 pm, with 210 vehicles",
+   "4 pm and 6 pm, with 200 vehicles each",
+   "6 pm, with 260 vehicles"
+  ],
+  "correct": 0,
+  "why": "The totals are 600, 630 and 600. Divide each by three to get 200, 210 and 200. The largest single count is 260. Two observations of 210 at 4 pm do not make that its average, and the two equal means are lower.",
+  "clue": "mean • three days",
+  "oral": [
+   "How much does one corrected count of +12 change a three-day mean?",
+   "It adds 4 to the mean. The correction changes the total once, then spreads across three observations."
+  ]
+ },
+ {
+  "title": "Traffic at rush hour",
+  "kind": "table",
+  "body": "A transportation office counted vehicles during equal intervals on three days. The council wants to target the hour with the greatest mean count. A resident points instead to the largest single observation.~The resident argues that the single busiest observation shows when congestion is most likely to occur. The council has asked its analyst to apply the original averaging rule consistently.~Each observation covers one hour. For each time slot, the office gives equal weight to each of the three daily counts.",
+  "label": "Vehicles per observation interval",
+  "rows": [
+   [
+    "Time",
+    "Mon",
+    "Tue",
+    "Wed"
+   ],
+   [
+    "4 pm",
+    "180",
+    "210",
+    "210"
+   ],
+   [
+    "5 pm",
+    "240",
+    "180",
+    "210"
+   ],
+   [
+    "6 pm",
+    "170",
+    "260",
+    "170"
+   ]
+  ],
+  "q": "The Tuesday count at 6 pm is corrected from 260 to 290. How does this change the comparison of the three means?",
+  "choices": [
+   "The mean at 6 pm exceeds the mean at 4 pm by 30.",
+   "The mean at 6 pm rises by 30.",
+   "5 pm and 6 pm now tie.",
+   "6 pm now leads alone."
+  ],
+  "correct": 2,
+  "why": "The corrected sum is 630, so the mean is 210. Choice D overlooks the existing 210 at 5 pm. Choice B adds all 30 to the mean instead of spreading them across three observations. For choice A, the sums differ by 30, spread across three days.",
+  "clue": "corrected • mean",
+  "oral": [
+   "How much does one corrected count of +12 change a three-day mean?",
+   "It adds 4 to the mean. The correction changes the total once, then spreads across three observations."
+  ]
+ },
+ {
+  "title": "A surplus and a deficit",
+  "kind": "table",
+  "body": "A local budget office defines balance as revenue minus spending. A positive balance is a surplus. A columnist argues that the year with the highest revenue must also have the largest surplus.~The figures cover the entire fiscal year. Borrowing is excluded from revenue. The office uses the same reporting method throughout the period.",
+  "label": "Local budget in millions of dollars",
+  "rows": [
+   [
+    "Year",
+    "Revenue",
+    "Spending"
+   ],
+   [
+    "1997",
+    "84",
+    "90"
+   ],
+   [
+    "1998",
+    "99",
+    "94"
+   ],
+   [
+    "1999",
+    "102",
+    "101"
+   ],
+   [
+    "2000",
+    "108",
+    "110"
+   ]
+  ],
+  "q": "Which year had the largest surplus?",
+  "choices": [
+   "1997",
+   "2000",
+   "1999",
+   "1998"
+  ],
+  "correct": 3,
+  "why": "The balances are −6, +5, +1 and −2 million. Choice B has the highest revenue but a deficit. Choice C has a smaller surplus than 1998. For choice A, spending exceeds revenue by six million.",
+  "clue": "revenue minus spending • largest surplus",
+  "oral": [
+   "Can revenue increase while a deficit grows?",
+   "Yes. Spending may rise by more. Have her build two budgets to demonstrate the claim."
+  ]
+ },
+ {
+  "title": "A surplus and a deficit",
+  "kind": "table",
+  "body": "A local budget office defines balance as revenue minus spending. A positive balance is a surplus. A columnist argues that the year with the highest revenue must also have the largest surplus.~The figures cover the entire fiscal year. Borrowing is excluded from revenue. The office uses the same reporting method throughout the period.",
+  "label": "Local budget in millions of dollars",
+  "rows": [
+   [
+    "Year",
+    "Revenue",
+    "Spending"
+   ],
+   [
+    "1997",
+    "84",
+    "90"
+   ],
+   [
+    "1998",
+    "99",
+    "94"
+   ],
+   [
+    "1999",
+    "102",
+    "101"
+   ],
+   [
+    "2000",
+    "108",
+    "110"
+   ]
+  ],
+  "q": "By how much did the balance improve from 1997 to 1998?",
+  "choices": [
+   "$1 million",
+   "$5 million",
+   "$11 million",
+   "$15 million"
+  ],
+  "correct": 2,
+  "why": "Moving from −6 to zero adds 6 and moving to +5 adds 5 more. Choice A compares only the sizes of the two balances. Choice D measures the change in revenue alone. For choice B, this is the closing surplus, excluding the earlier deficit.",
+  "clue": "balance • from 1997 to 1998",
+  "oral": [
+   "Can revenue increase while a deficit grows?",
+   "Yes. Spending may rise by more. Have her build two budgets to demonstrate the claim."
+  ]
+ },
+ {
+  "title": "A voice in the decision",
+  "kind": "text",
+  "body": "A federal office must set withdrawal limits. Under Plan A, the office sends tribal councils a completed rule two weeks before publication and offers to explain it. Under Plan B, council delegates review possible limits before the office chooses one. The administrator may reject any recommendation but must publish a written response to each. Both plans provide identical grants for new equipment. The administrator signs the final rule under either plan.~An observer argues that consultation has little value unless the councils can prevent adoption of an objectionable rule. Another argues that requiring a public explanation may affect the decision even if formal authority stays with the office.",
+  "label": "Two water proposals",
+  "rows": [],
+  "q": "Which change in the decision process would follow from adopting Plan B instead of Plan A?",
+  "choices": [
+   "Delegates could withhold consent until the limit is revised.",
+   "Delegates could influence the limit before the agency settles on it.",
+   "Delegates would assume responsibility for enforcing the limit.",
+   "Delegates could require a larger grant for a stricter limit."
+  ],
+  "correct": 1,
+  "why": "The administrator must respond while alternatives remain open. The right to reject advice rules out a veto. Identical grants rule out bargaining over funding, and the plan grants no enforcement power.",
+  "clue": "before the office chooses • may reject",
+  "oral": [
+   "Which verb would give the delegates greater authority than “recommend”?",
+   "“Approve” in a rule requiring their approval would make consent necessary. Ask her to rewrite the sentence."
+  ]
+ },
+ {
+  "title": "A voice in the decision",
+  "kind": "text",
+  "body": "A federal office must set withdrawal limits. Under Plan A, the office sends tribal councils a completed rule two weeks before publication and offers to explain it. Under Plan B, council delegates review possible limits before the office chooses one. The administrator may reject any recommendation but must publish a written response to each. Both plans provide identical grants for new equipment. The administrator signs the final rule under either plan.~An observer argues that consultation has little value unless the councils can prevent adoption of an objectionable rule. Another argues that requiring a public explanation may affect the decision even if formal authority stays with the office.",
+  "label": "Two water proposals",
+  "rows": [],
+  "q": "Which record would provide the strongest evidence that the office fulfilled its distinctive obligation under Plan B?",
+  "choices": [
+   "A public register matching each recommendation with the agency’s reasons",
+   "Dated minutes establishing that delegates met before the vote",
+   "A published final rule bearing the administrator’s signature",
+   "Receipts confirming that each council obtained the same grant"
+  ],
+  "correct": 0,
+  "why": "Minutes prove timely participation but cannot establish a response. The register connects each proposal to a public explanation. Funding and a signed rule are features of both plans.",
+  "clue": "publish • each",
+  "oral": [
+   "Which verb would give the delegates greater authority than “recommend”?",
+   "“Approve” in a rule requiring their approval would make consent necessary. Ask her to rewrite the sentence."
+  ]
+ },
+ {
+  "title": "Leaving the farm",
+  "kind": "text",
+  "body": "The second harvest failed before the rent came due. Had the crop held, we might have stayed another year. My sister offered us her spare room in Chicago. A mill in Detroit advertised higher wages, yet nobody there could meet us at the station. A neighbor lent us the fare after we had chosen Chicago. We expected my sister to introduce us to the foreman, though she could promise no position.~A newspaper account of the move emphasized the difference between rural earnings and factory pay. The family’s account suggests that the decision to leave and the selection of a destination may have depended on different considerations.~Researchers studying migration distinguish conditions that put pressure on people to leave their original home from attractions at a destination and resources that make the journey possible.",
+  "label": "Reconstructed migration letter, 1917",
+  "rows": [],
+  "q": "Which detail helps explain the decision to leave independently of the choice between northern cities?",
+  "choices": [
+   "The failure of successive harvests before rent came due",
+   "The difference between the wages advertised in the two cities",
+   "The availability of temporary housing with a relative",
+   "The loan that covered the cost of reaching the station"
+  ],
+  "correct": 0,
+  "why": "The family says a successful harvest might have kept them home. Housing and wages help explain where to go. The loan came after the decision and helped them travel.",
+  "clue": "place of origin • might have stayed",
+  "oral": [
+   "Would a higher advertised wage explain the choice of Chicago over Detroit?",
+   "The higher wage was in Detroit. Ask her to identify the evidence that explains this family’s particular choice."
+  ]
+ },
+ {
+  "title": "Leaving the farm",
+  "kind": "text",
+  "body": "The second harvest failed before the rent came due. Had the crop held, we might have stayed another year. My sister offered us her spare room in Chicago. A mill in Detroit advertised higher wages, yet nobody there could meet us at the station. A neighbor lent us the fare after we had chosen Chicago. We expected my sister to introduce us to the foreman, though she could promise no position.~A newspaper account of the move emphasized the difference between rural earnings and factory pay. The family’s account suggests that the decision to leave and the selection of a destination may have depended on different considerations.~Researchers studying migration distinguish conditions that put pressure on people to leave their original home from attractions at a destination and resources that make the journey possible.",
+  "label": "Reconstructed migration letter, 1917",
+  "rows": [],
+  "q": "Which comparison would best test whether personal contacts affected where migrants settled, apart from differences in wages?",
+  "choices": [
+   "Migrants who obtained jobs, compared by how much they earned after arriving",
+   "Households renting rooms near factories, grouped by their current family size",
+   "Cities offering different wages, ranked by the number of new packinghouses",
+   "Cities offering similar wages, compared by migrants’ prior family ties and actual destinations"
+  ],
+  "correct": 3,
+  "why": "Compare destinations while holding the wage incentive roughly constant. Factory counts measure labor demand, later pay describes outcomes and family size reveals no prior contacts in alternative cities.",
+  "clue": "personal contacts • apart from differences in wages",
+  "oral": [
+   "Would a higher advertised wage explain the choice of Chicago over Detroit?",
+   "The higher wage was in Detroit. Ask her to identify the evidence that explains this family’s particular choice."
+  ]
+ },
+ {
+  "title": "Opening hours and equal access",
+  "kind": "text",
+  "body": "In his letter from Birmingham jail, Martin Luther King Jr. defended nonviolent action against segregation and challenged demands for continued delay. Consider a city where one public pool admits Black residents on Friday and white residents on other days. A commissioner proposes adding two hours to every day while leaving the admission schedule unchanged. Organizers reply that their objection would remain even if both groups received equal hours.~The commissioner defends the proposal on the ground that every resident would gain access to more hours of recreation. The organizers ask the city to consider the terms under which an individual may enter.",
+  "label": "Birmingham, 1963  /  Historical context and an imagined ordinance",
+  "rows": [],
+  "q": "Which criticism of the proposal follows most directly from the organizers’ argument?",
+  "choices": [
+   "The added hours would leave the groups with unequal weekly totals.",
+   "The proposal would delay a decision about dividing operating costs.",
+   "The plan would leave Friday visitors with fewer choices of time.",
+   "The city would continue to make race a condition of entry."
+  ],
+  "correct": 3,
+  "why": "The concession “even if” rules out unequal hours as the underlying grievance. Friday scheduling is a consequence of the race rule. Costs are outside the dispute. Only removing racial conditions addresses the objection even with equal hours.",
+  "clue": "even if • schedule unchanged",
+  "oral": [
+   "What rule would remain if every session lasted an extra hour?",
+   "Race would still govern entry. Have her name the grievance before evaluating the proposed remedy."
+  ]
+ },
+ {
+  "title": "Opening hours and equal access",
+  "kind": "text",
+  "body": "In his letter from Birmingham jail, Martin Luther King Jr. defended nonviolent action against segregation and challenged demands for continued delay. Consider a city where one public pool admits Black residents on Friday and white residents on other days. A commissioner proposes adding two hours to every day while leaving the admission schedule unchanged. Organizers reply that their objection would remain even if both groups received equal hours.~The commissioner defends the proposal on the ground that every resident would gain access to more hours of recreation. The organizers ask the city to consider the terms under which an individual may enter.",
+  "label": "Birmingham, 1963  /  Historical context and an imagined ordinance",
+  "rows": [],
+  "q": "Which revision would remove the organizers’ specific grievance without requiring additional operating hours?",
+  "choices": [
+   "Use the same capacity and admission rules for all residents at every session.",
+   "Provide separate pools of identical quality with the same weekly schedules.",
+   "Allocate sessions to each racial group in proportion to its population.",
+   "Alternate the two groups between morning and afternoon sessions each week."
+  ],
+  "correct": 0,
+  "why": "The first principle is equal access to the same facility. Rotation, equivalent facilities and proportional time each retain racial separation even if they distribute resources more evenly.",
+  "clue": "admission • equal hours",
+  "oral": [
+   "What rule would remain if every session lasted an extra hour?",
+   "Race would still govern entry. Have her name the grievance before evaluating the proposed remedy."
+  ]
+ },
+ {
+  "title": "A right and an audience",
+  "kind": "text",
+  "body": "Source A — A citizen may speak without a permit, yet the price of a radio spot puts much of the electorate beyond reach. Public broadcasting time would help unfamiliar candidates reach listeners. ~Source B — An unrestricted right to publish supplies no guarantee of readers. I would still oppose allocating public airtime. A committee charged with dividing it might favor established organizations, and smaller groups could lose the very opportunity the plan promises.~The proposal would reserve broadcast time for campaign messages and let an appointed committee distribute those minutes among competing political organizations.",
+  "label": "Paired arguments about campaign speech",
+  "rows": [],
+  "q": "Which distinction is central to both arguments?",
+  "choices": [
+   "The reach of established candidates and their entitlement to more time",
+   "The cost of broadcast time and the cost of issuing permits",
+   "The right to publish and a right to receive publicly funded time",
+   "Legal permission to speak and the practical ability to reach listeners"
+  ],
+  "correct": 3,
+  "why": "Both describe a gap between permission and reach. Only the first favors public time, and neither claims an entitlement to it. The second fears favoritism. Neither compares permit fees.",
+  "clue": "beyond reach • no guarantee",
+  "oral": [
+   "Could the two writers agree about the problem and vote differently?",
+   "Yes. Both see an audience problem. They differ on whether government allocation will solve it."
+  ]
+ },
+ {
+  "title": "A right and an audience",
+  "kind": "text",
+  "body": "Source A — A citizen may speak without a permit, yet the price of a radio spot puts much of the electorate beyond reach. Public broadcasting time would help unfamiliar candidates reach listeners. ~Source B — An unrestricted right to publish supplies no guarantee of readers. I would still oppose allocating public airtime. A committee charged with dividing it might favor established organizations, and smaller groups could lose the very opportunity the plan promises.~The proposal would reserve broadcast time for campaign messages and let an appointed committee distribute those minutes among competing political organizations.",
+  "label": "Paired arguments about campaign speech",
+  "rows": [],
+  "q": "Which finding would most directly weaken the objection in the second argument?",
+  "choices": [
+   "Established groups already have larger audiences before the plan begins.",
+   "Allocation records show comparable access for small and established groups under the proposed rules.",
+   "The cost of radio advertising has risen faster than campaign contributions.",
+   "More listeners remember debates after stations begin carrying them free of charge."
+  ],
+  "correct": 1,
+  "why": "The objection concerns biased allocation. Records comparing actual access address it. Prices support the first writer’s concern, audience recall measures attention and an earlier audience gap cannot show how the committee distributes time.",
+  "clue": "might favor • smaller groups",
+  "oral": [
+   "Could the two writers agree about the problem and vote differently?",
+   "Yes. Both see an audience problem. They differ on whether government allocation will solve it."
+  ]
+ },
+ {
+  "title": "Prices and family budgets",
+  "kind": "text",
+  "body": "Source A — A family owes $300 every month. When factory hours and earnings fall with prices, the debt absorbs a greater share of pay. Orders at the local store may shrink even though merchandise is cheaper. ~Source B — New machinery allows a mill to reduce prices while maintaining its payroll and each worker’s earnings. A household can purchase more from its usual pay. I would want wage records before calling a price decline harmful.~The family’s contract requires the same monthly payment throughout the year, regardless of changes in retail prices. The two writers are considering different explanations for a fall in prices.",
+  "label": "Two accounts of falling prices",
+  "rows": [],
+  "q": "Which information would both economists need before assessing the effect of a price decline on households?",
+  "choices": [
+   "The size of the reduction in orders placed by retailers",
+   "The change in household earnings over the same period",
+   "The portion of household income committed to fixed debt",
+   "The change in output per machine at the local mill"
+  ],
+  "correct": 1,
+  "why": "The first account links the debt burden to falling pay. The second links purchasing power to unchanged pay. Debt and retail orders belong to the first account, while machinery is the second writer’s explanation.",
+  "clue": "earnings fall • maintaining earnings",
+  "oral": [
+   "If pay doubles while the debt payment doubles, what changes in the debt share?",
+   "Nothing. Ask for a numerical example such as $100 of $500 becoming $200 of $1,000."
+  ]
+ },
+ {
+  "title": "Prices and family budgets",
+  "kind": "text",
+  "body": "Source A — A family owes $300 every month. When factory hours and earnings fall with prices, the debt absorbs a greater share of pay. Orders at the local store may shrink even though merchandise is cheaper. ~Source B — New machinery allows a mill to reduce prices while maintaining its payroll and each worker’s earnings. A household can purchase more from its usual pay. I would want wage records before calling a price decline harmful.~The family’s contract requires the same monthly payment throughout the year, regardless of changes in retail prices. The two writers are considering different explanations for a fall in prices.",
+  "label": "Two accounts of falling prices",
+  "rows": [],
+  "q": "Which finding most directly challenges the first writer’s explanation of how a fixed debt becomes harder to carry?",
+  "choices": [
+   "Monthly earnings rose from $900 to $1,200 while the payment stayed at $300.",
+   "Customers cut store purchases despite a decline in the price of goods.",
+   "Retailers cut orders even before all the new prices were advertised.",
+   "Monthly earnings fell from $1,200 to $900 while the payment stayed at $300."
+  ],
+  "correct": 0,
+  "why": "The payment falls from one third to one quarter of earnings. Reversing the pay figures supports the argument. Purchases and orders concern later links and cannot establish the fraction of income owed.",
+  "clue": "first causal link • same payment",
+  "oral": [
+   "If pay doubles while the debt payment doubles, what changes in the debt share?",
+   "Nothing. Ask for a numerical example such as $100 of $500 becoming $200 of $1,000."
+  ]
+ },
+ {
+  "title": "Who controls the records?",
+  "kind": "text",
+  "body": "Editorial — No county can compel an upstream town across a state line to share its figures. Congress should place a federal office in charge of a common reporting calendar. Local boards should keep control of water distribution. ~Reply — We share the need for comparable records. The existing interstate river commission should set the calendar. Federal grants could pay for equipment without transferring authority to Washington. Local boards should still decide how water is divided.~Both writers want the figures made public at the end of each season. Neither proposes a uniform limit on how much water farms and cities may withdraw.",
+  "label": "Editorial and response",
+  "rows": [],
+  "q": "On which issue do the editorial and the reply take opposing positions?",
+  "choices": [
+   "Whether federal money could cover equipment costs",
+   "Which institution should direct the reporting schedule",
+   "Whether the states need records that can be compared",
+   "Whether local boards should retain distribution authority"
+  ],
+  "correct": 1,
+  "why": "The editorial gives coordination to a federal office and the reply gives it to the river commission. They agree about local distribution and comparable records. Only the reply mentions funding, so there is no stated disagreement about it.",
+  "clue": "in charge • commission should set",
+  "oral": [
+   "Can a group supply money without setting policy?",
+   "Yes. The reply specifically separates a federal grant from the commission’s authority over the calendar."
+  ]
+ },
+ {
+  "title": "Who controls the records?",
+  "kind": "text",
+  "body": "Editorial — No county can compel an upstream town across a state line to share its figures. Congress should place a federal office in charge of a common reporting calendar. Local boards should keep control of water distribution. ~Reply — We share the need for comparable records. The existing interstate river commission should set the calendar. Federal grants could pay for equipment without transferring authority to Washington. Local boards should still decide how water is divided.~Both writers want the figures made public at the end of each season. Neither proposes a uniform limit on how much water farms and cities may withdraw.",
+  "label": "Editorial and response",
+  "rows": [],
+  "q": "Which arrangement would satisfy the reply’s position on both funding and control?",
+  "choices": [
+   "An upstream county finances meters and sets reporting dates for the entire basin.",
+   "The river commission funds equipment while each county chooses its reporting dates.",
+   "Congress finances meters while the river commission sets reporting dates.",
+   "Congress finances meters on condition that its agency select the reporting dates."
+  ],
+  "correct": 2,
+  "why": "Separate payment from power. The reply permits federal grants and gives scheduling to the commission. Federal conditions would transfer control. Neither independent counties nor a single upstream county would put the commission in charge.",
+  "clue": "without transferring authority",
+  "oral": [
+   "Can a group supply money without setting policy?",
+   "Yes. The reply specifically separates a federal grant from the commission’s authority over the calendar."
+  ]
+ },
+ {
+  "title": "The rule before the flood",
+  "kind": "text",
+  "body": "“They are to govern by promulgated established laws, not to be varied in particular cases …” ~A benefits office ordinarily sets an income ceiling. After a flood, its director pays several households above it. A statute permits emergency rules. The auditor asks whether any such rule was published and in effect when officials decided the applications. The director cites grateful residents and a later vote endorsing the payments.~The auditor will compare the cases of households that received payments with those whose applications were denied. The agency has been asked to preserve the rules and original decisions for review.~For this review, “promulgated” means officially made public. The statute permits a rule to take effect only after publication. The office must document the standard it used for all applicants.",
+  "label": "John Locke, Second Treatise of Government, §142  /  Application",
+  "rows": [],
+  "q": "Which evidence would most strengthen the director’s defense under Locke’s principle?",
+  "choices": [
+   "Local voters approved the particular awards after reviewing the recipients’ circumstances.",
+   "Every recipient submitted a personal appeal before the director made the payments.",
+   "A previously published rule authorized aid for every home meeting a specified damage threshold.",
+   "The statute gave the director authority to draft emergency regulations in the future."
+  ],
+  "correct": 2,
+  "why": "Authority to draft a rule does not show that one already existed. A public, preexisting standard can apply to everyone. Later support and individual appeals establish neither a general rule nor its effective date.",
+  "clue": "promulgated • established • in effect",
+  "oral": [
+   "What if the director publishes a rule a week after paying the claims?",
+   "A later publication alone cannot establish a public rule already in force. Ask which date the auditor needs."
+  ]
+ },
+ {
+  "title": "The rule before the flood",
+  "kind": "text",
+  "body": "“They are to govern by promulgated established laws, not to be varied in particular cases …” ~A benefits office ordinarily sets an income ceiling. After a flood, its director pays several households above it. A statute permits emergency rules. The auditor asks whether any such rule was published and in effect when officials decided the applications. The director cites grateful residents and a later vote endorsing the payments.~The auditor will compare the cases of households that received payments with those whose applications were denied. The agency has been asked to preserve the rules and original decisions for review.~For this review, “promulgated” means officially made public. The statute permits a rule to take effect only after publication. The office must document the standard it used for all applicants.",
+  "label": "John Locke, Second Treatise of Government, §142  /  Application",
+  "rows": [],
+  "q": "Assume the emergency rule was valid. Which finding most seriously challenges the way it was applied?",
+  "choices": [
+   "Officials required every applicant to document the extent of the damage.",
+   "Equally qualified households were excluded solely because they lacked political contacts.",
+   "The agency published translated copies of the rule after the flood.",
+   "Payments varied with the amount of damage under the published formula."
+  ],
+  "correct": 1,
+  "why": "Political connections introduce an arbitrary exception. A common documentation requirement and differences based on the same formula are consistent with the principle. Later translations alone do not establish unequal treatment.",
+  "clue": "particular cases • equally damaged",
+  "oral": [
+   "What if the director publishes a rule a week after paying the claims?",
+   "A later publication alone cannot establish a public rule already in force. Ask which date the auditor needs."
+  ]
+ },
+ {
+  "title": "Returning a bill",
+  "kind": "text",
+  "body": "Congress passes a bill. The president returns it to the originating chamber with written objections. That chamber records the objections and votes again. The second chamber must also reconsider the bill if the first reaches the required threshold.~Article I, section 7 provides that after reconsideration, “if approved by two thirds of that House, it shall become a Law.” The same two-thirds threshold applies separately in the house that first received the objections. The president heads the executive branch. The two houses of Congress form the legislative branch.",
+  "label": "A constitutional process  /  Article I, section 7",
+  "rows": [],
+  "q": "Which relationship between branches is represented by the stamp in the cartoon?",
+  "choices": [
+   "The judiciary determines whether a proposed measure exceeds congressional power.",
+   "The executive suspends enforcement of a law already enacted by Congress.",
+   "The executive checks Congress before a proposed measure becomes law.",
+   "Congress examines the president’s use of executive authority."
+  ],
+  "correct": 2,
+  "why": "The president returns a proposed bill with objections. A suspension would concern an existing law. A court ruling or legislative investigation would require a different actor.",
+  "clue": "returns it • written objections • VETO",
+  "oral": [
+   "What if just one chamber reaches two thirds?",
+   "The override fails. Ask her to underline the word that requires agreement from both chambers."
+  ]
+ },
+ {
+  "title": "Returning a bill",
+  "kind": "text",
+  "body": "Congress passes a bill. The president returns it to the originating chamber with written objections. That chamber records the objections and votes again. The second chamber must also reconsider the bill if the first reaches the required threshold.~Article I, section 7 provides that after reconsideration, “if approved by two thirds of that House, it shall become a Law.” The same two-thirds threshold applies separately in the house that first received the objections. The president heads the executive branch. The two houses of Congress form the legislative branch.",
+  "label": "A constitutional process  /  Article I, section 7",
+  "rows": [],
+  "q": "What is the significance of the door in the cartoon?",
+  "choices": [
+   "A joint vote can offset weak support in one chamber with a larger margin in the other.",
+   "The originating chamber can enact the bill by increasing its own majority.",
+   "Congress can send the objections to a court for a binding vote on the bill.",
+   "Each chamber can reconsider the bill and overcome the objection with the required vote."
+  ],
+  "correct": 3,
+  "why": "The label requires two thirds in each house. A vote in one chamber or a combined total cannot substitute for two separate thresholds. The cartoon assigns no role to a court.",
+  "clue": "two thirds • each house",
+  "oral": [
+   "What if just one chamber reaches two thirds?",
+   "The override fails. Ask her to underline the word that requires agreement from both chambers."
+  ]
+ },
+ {
+  "title": "A milestone in representation",
+  "kind": "text",
+  "body": "1996   Barack Obama wins election to the Illinois State Senate. ~2004   He wins a seat in the U.S. Senate representing Illinois. ~2008   Voters elect the first African American president of the United States. ~2009   Obama takes the presidential oath. ~A museum editor wants a caption explaining how representation changed. A second editor proposes describing a change in legal eligibility. Neither editor supplies the text of any new law.~The exhibit’s legal reference card indicates that the presidential eligibility requirements in force in 2008 were the same as those in force at the preceding election.",
+  "label": "Career timeline and museum brief",
+  "rows": [],
+  "q": "Which interpretation best fits the distinction the museum wants to make?",
+  "choices": [
+   "The oath of office first established a legal right to seek the presidency.",
+   "An election amended the qualifications governing who could seek the presidency.",
+   "An election changed who had held the presidency under existing qualifications.",
+   "Election to the U.S. Senate made prior service in a state senate a presidential requirement."
+  ],
+  "correct": 2,
+  "why": "“First” describes a milestone in representation. Neither election nor oath documents a change in law. One candidate’s path does not establish a requirement for others.",
+  "clue": "first • elect • representation",
+  "oral": [
+   "What would a timeline of eligibility changes need to include?",
+   "Effective dates and the old and new requirements. A list of successful candidates cannot supply those rules."
+  ]
+ },
+ {
+  "title": "A milestone in representation",
+  "kind": "text",
+  "body": "1996   Barack Obama wins election to the Illinois State Senate. ~2004   He wins a seat in the U.S. Senate representing Illinois. ~2008   Voters elect the first African American president of the United States. ~2009   Obama takes the presidential oath. ~A museum editor wants a caption explaining how representation changed. A second editor proposes describing a change in legal eligibility. Neither editor supplies the text of any new law.~The exhibit’s legal reference card indicates that the presidential eligibility requirements in force in 2008 were the same as those in force at the preceding election.",
+  "label": "Career timeline and museum brief",
+  "rows": [],
+  "q": "Which comparison would most directly allow a researcher to verify the legal reference card independently?",
+  "choices": [
+   "The offices previously held by the candidates who won the two elections",
+   "The number of candidates from Illinois who ran for federal office in each decade",
+   "The racial composition of the electorate in successive presidential elections",
+   "The governing qualifications immediately before and after the election"
+  ],
+  "correct": 3,
+  "why": "Only legal provisions can establish a change in legal qualifications. Electorate composition, candidate counts and career histories may reveal social change without showing a change in law.",
+  "clue": "verify • eligibility requirements • preceding election",
+  "oral": [
+   "What would a timeline of eligibility changes need to include?",
+   "Effective dates and the old and new requirements. A list of successful candidates cannot supply those rules."
+  ]
+ },
+ {
+  "title": "A conviction on appeal",
+  "kind": "text",
+  "body": "Police searched a home and seized material used at trial. An Ohio trial court convicted Dollree Mapp. The state’s highest court allowed that conviction to stand. The U.S. Supreme Court later reversed the judgment in 1961, holding that evidence obtained in violation of the Fourth Amendment could not be used in state criminal proceedings. An archive holds a 1980 reprint of the trial record and a 1972 reprint of the federal opinion.~The catalog sorts items by the date each physical copy entered the collection. A historian preparing an account of the dispute wants to reconstruct the order of the legal actions.~An affirmance leaves the earlier judgment in place. A reversal overturns that judgment. Evidence ruled inadmissible cannot be used at trial.",
+  "label": "Mapp v. Ohio  /  Case summary",
+  "rows": [],
+  "q": "A catalog lists the 1972 reprint first. Which sequence describes the court proceedings following the search?",
+  "choices": [
+   "Trial conviction, federal reversal, state affirmance",
+   "Federal reversal, trial conviction, state affirmance",
+   "Trial conviction, state affirmance, federal reversal",
+   "State affirmance, trial conviction, federal reversal"
+  ],
+  "correct": 2,
+  "why": "The conviction must exist before it can stand on review. The federal ruling follows the state affirmance. Starting with a reprint confuses publication with the case, and placing either review before its underlying judgment reverses the record.",
+  "clue": "convicted • allowed to stand • later",
+  "oral": [
+   "Why might a later printed document describe an earlier event?",
+   "A reprint preserves an older record. Have her put the court actions in order without looking at publication dates."
+  ]
+ },
+ {
+  "title": "A conviction on appeal",
+  "kind": "text",
+  "body": "Police searched a home and seized material used at trial. An Ohio trial court convicted Dollree Mapp. The state’s highest court allowed that conviction to stand. The U.S. Supreme Court later reversed the judgment in 1961, holding that evidence obtained in violation of the Fourth Amendment could not be used in state criminal proceedings. An archive holds a 1980 reprint of the trial record and a 1972 reprint of the federal opinion.~The catalog sorts items by the date each physical copy entered the collection. A historian preparing an account of the dispute wants to reconstruct the order of the legal actions.~An affirmance leaves the earlier judgment in place. A reversal overturns that judgment. Evidence ruled inadmissible cannot be used at trial.",
+  "label": "Mapp v. Ohio  /  Case summary",
+  "rows": [],
+  "q": "Under the rule in the summary, which fact is decisive in determining whether the material could be used at trial?",
+  "choices": [
+   "The search that produced the material violated a constitutional protection.",
+   "The state’s highest court allowed a judgment based on the material to stand.",
+   "The prosecution relied on the material to obtain a conviction in state court.",
+   "A federal court reviewed the record after the state proceedings had ended."
+  ],
+  "correct": 0,
+  "why": "The decisive condition is how police obtained the evidence. Reliance at trial, state approval and later review describe procedure. None of those facts alone establishes a violation in the search.",
+  "clue": "obtained in violation",
+  "oral": [
+   "Why might a later printed document describe an earlier event?",
+   "A reprint preserves an older record. Have her put the court actions in order without looking at publication dates."
+  ]
+ },
+ {
+  "title": "Three names on the tally",
+  "kind": "text",
+  "body": "Under the procedure used in 1800, electors did not designate separate votes for president and vice president. Thomas Jefferson received 73 electoral votes, Aaron Burr 73 and John Adams 65. The House chose between the tied leaders, with each state delegation casting one vote. Jefferson prevailed. A historian argues that a chart comparing only Jefferson and Adams would conceal the reason the House participated.~An exhibit designer proposes showing only the difference between the leading candidates of the two rival political parties. A second designer objects that this would make the final vote look unnecessary.",
+  "label": "Election of 1800",
+  "rows": [],
+  "q": "Which fact explains why Jefferson’s lead over Adams was insufficient to settle the election?",
+  "choices": [
+   "Each state delegation had one vote in the House.",
+   "Another candidate equaled Jefferson’s electoral total.",
+   "Adams finished eight electoral votes behind Jefferson.",
+   "Electors voted before the House made its selection."
+  ],
+  "correct": 1,
+  "why": "The tie explains why the House had to act. The eight-vote gap is already visible. The rule governing state delegations explains how the House acted and chronology only tells when.",
+  "clue": "only • reason • tied leaders",
+  "oral": [
+   "Why is a chart with two accurate numbers still misleading?",
+   "It can leave out Burr. A missing fact can distort a true comparison without changing either number."
+  ]
+ },
+ {
+  "title": "Three names on the tally",
+  "kind": "text",
+  "body": "Under the procedure used in 1800, electors did not designate separate votes for president and vice president. Thomas Jefferson received 73 electoral votes, Aaron Burr 73 and John Adams 65. The House chose between the tied leaders, with each state delegation casting one vote. Jefferson prevailed. A historian argues that a chart comparing only Jefferson and Adams would conceal the reason the House participated.~An exhibit designer proposes showing only the difference between the leading candidates of the two rival political parties. A second designer objects that this would make the final vote look unnecessary.",
+  "label": "Election of 1800",
+  "rows": [],
+  "q": "Which exhibit would best explain why the decision moved to the House and how it was resolved?",
+  "choices": [
+   "A tally for all three candidates followed by a record of votes by state delegation",
+   "A record of House members by party followed by the number of electors per state",
+   "A tally for all three candidates followed by each state’s population",
+   "The difference between Jefferson and Adams followed by a list of participating states"
+  ],
+  "correct": 0,
+  "why": "The exhibit needs both the tied electoral totals and the state-by-state decision. A two-person margin hides the tie. Population and party counts cannot substitute for the actual delegation votes.",
+  "clue": "both stages • delegation",
+  "oral": [
+   "Why is a chart with two accurate numbers still misleading?",
+   "It can leave out Burr. A missing fact can distort a true comparison without changing either number."
+  ]
+ },
+ {
+  "title": "A list of rights",
+  "kind": "text",
+  "body": "Source A — Why forbid the new government to do what the Constitution never authorized it to do? A list of exceptions may suggest that whatever is left unnamed lies within its reach. ~Source B — Powers written in broad language will invite ambitious interpretations. Let the people insist on express protections for speech, worship and other liberties before officials test those boundaries. ~The Ninth Amendment later warned against interpreting the enumeration of certain rights to deny others retained by the people.",
+  "label": "Ratification debate  /  Reconstructed arguments",
+  "rows": [],
+  "q": "Which danger does the first writer see in expressly protecting certain rights?",
+  "choices": [
+   "Officials might use broad grants of power to resist any explicit limits.",
+   "The Constitution might grant additional powers exclusively to state officials.",
+   "A list might prevent the people from demanding written protections.",
+   "Officials might infer that liberties left off the list receive less protection."
+  ],
+  "correct": 3,
+  "why": "“Left unnamed” identifies the risk of omission. Broad grants concern the second writer. A list itself supplies written protections. Neither writer discusses an exclusive grant to state officials.",
+  "clue": "left unnamed • list",
+  "oral": [
+   "Does a disagreement over a list prove that one writer opposes rights?",
+   "No. Each fears a different risk to liberty. Ask her to state those two risks in her own words."
+  ]
+ },
+ {
+  "title": "A list of rights",
+  "kind": "text",
+  "body": "Source A — Why forbid the new government to do what the Constitution never authorized it to do? A list of exceptions may suggest that whatever is left unnamed lies within its reach. ~Source B — Powers written in broad language will invite ambitious interpretations. Let the people insist on express protections for speech, worship and other liberties before officials test those boundaries. ~The Ninth Amendment later warned against interpreting the enumeration of certain rights to deny others retained by the people.",
+  "label": "Ratification debate  /  Reconstructed arguments",
+  "rows": [],
+  "q": "Which interpretation of the Ninth Amendment most directly answers the first writer?",
+  "choices": [
+   "The rights omitted from the list are powers reserved exclusively to state governments.",
+   "Any right named in the Constitution may be suspended if Congress authorizes it.",
+   "The naming of some rights cannot itself justify denying others retained by the people.",
+   "The people retain only the rights that were expressly included at ratification."
+  ],
+  "correct": 2,
+  "why": "Enumeration means listing. The amendment guards against treating a list as exhaustive. Reserved government powers are a different issue, and suspension is not authorized by the quoted principle.",
+  "clue": "enumeration • others retained",
+  "oral": [
+   "Does a disagreement over a list prove that one writer opposes rights?",
+   "No. Each fears a different risk to liberty. Ask her to state those two risks in her own words."
+  ]
+ },
+ {
+  "title": "A court order in Little Rock",
+  "kind": "text",
+  "body": "In 1954, Brown v. Board of Education held that racial segregation in public schools violated equal protection. In Little Rock in 1957, state resistance obstructed the entry of nine Black students into Central High School. President Eisenhower used federal troops to assist enforcement of the federal court’s desegregation order. A commentator argues that the episode shows why a judicial decision may require another branch to put it into effect.~State and national officials disagreed over how the order would be implemented. The episode therefore permits two distinct comparisons, one between branches and another between levels of government.~A constitutional historian distinguishes federalism, which concerns the division of authority between levels of government, from separation of powers, which concerns the functions of different branches within a government.",
+  "label": "School desegregation  /  Historical summary",
+  "rows": [],
+  "q": "Which detail most directly illustrates the commentator’s argument about implementing a judicial decision?",
+  "choices": [
+   "The Supreme Court interpreted the equal protection guarantee.",
+   "Nine students sought enrollment after the ruling in Brown.",
+   "Eisenhower used troops to help carry out a federal court order.",
+   "State authorities attempted to prevent entry into the school."
+  ],
+  "correct": 2,
+  "why": "The argument needs action by another branch that implements the ruling. Interpretation is judicial, state resistance obstructed implementation, and enrollment efforts were made by private citizens.",
+  "clue": "another branch • put it into effect",
+  "oral": [
+   "Which two actions illustrate separate branches working together?",
+   "A court ordered desegregation and the president helped enforce the order. Ask her to name both branches."
+  ]
+ },
+ {
+  "title": "A court order in Little Rock",
+  "kind": "text",
+  "body": "In 1954, Brown v. Board of Education held that racial segregation in public schools violated equal protection. In Little Rock in 1957, state resistance obstructed the entry of nine Black students into Central High School. President Eisenhower used federal troops to assist enforcement of the federal court’s desegregation order. A commentator argues that the episode shows why a judicial decision may require another branch to put it into effect.~State and national officials disagreed over how the order would be implemented. The episode therefore permits two distinct comparisons, one between branches and another between levels of government.~A constitutional historian distinguishes federalism, which concerns the division of authority between levels of government, from separation of powers, which concerns the functions of different branches within a government.",
+  "label": "School desegregation  /  Historical summary",
+  "rows": [],
+  "q": "Which question examines the events specifically through the principle of federalism?",
+  "choices": [
+   "How did the executive branch assist the judicial branch in implementing its ruling?",
+   "How was the conflict between state action and national authority resolved?",
+   "How did public opposition affect the president’s decision to send troops?",
+   "How did equal protection affect the constitutional status of separate schools?"
+  ],
+  "correct": 1,
+  "why": "Federalism concerns levels of government. Executive and judicial cooperation concerns branches. Equal protection concerns rights, and public opposition concerns political influence.",
+  "clue": "federalism • state resistance",
+  "oral": [
+   "Which two actions illustrate separate branches working together?",
+   "A court ordered desegregation and the president helped enforce the order. Ask her to name both branches."
+  ]
+ },
+ {
+  "title": "Aid after the war",
+  "kind": "text",
+  "body": "Source A — In 1947 the Truman administration sought assistance for Greece and Turkey. It described the danger that armed groups or outside pressure could undermine political independence. ~Source B — The Marshall Plan supported wider European recovery. Its advocates reasoned that broken transport networks, scarce supplies and weak production threatened political stability. Rebuilding economic activity could reduce those pressures. ~A researcher wants to separate the intended purposes of these programs from their measured results.~The researcher has access to government statements, records of the amounts actually distributed and national production statistics. Several countries experienced some economic recovery even before the first shipments arrived.",
+  "label": "Two policy goals  /  Historical summaries",
+  "rows": [],
+  "q": "Which assumption about foreign assistance is common to both accounts?",
+  "choices": [
+   "Addressing conditions in other countries can help preserve political stability.",
+   "Increasing production is the principal defense against armed groups in every country.",
+   "Military assistance must precede investment in transport and production.",
+   "Outside pressure is the primary cause of shortages in recovering economies."
+  ],
+  "correct": 0,
+  "why": "Political threats motivate assistance in both accounts. The recovery plan emphasizes production without prescribing it everywhere. Neither account traces all shortages to outside pressure or requires military aid first.",
+  "clue": "danger • threatened • could",
+  "oral": [
+   "Could the program have a clear goal but uncertain results?",
+   "Yes. A speech can establish a purpose. Production records help test whether the economy recovered."
+  ]
+ },
+ {
+  "title": "Aid after the war",
+  "kind": "text",
+  "body": "Source A — In 1947 the Truman administration sought assistance for Greece and Turkey. It described the danger that armed groups or outside pressure could undermine political independence. ~Source B — The Marshall Plan supported wider European recovery. Its advocates reasoned that broken transport networks, scarce supplies and weak production threatened political stability. Rebuilding economic activity could reduce those pressures. ~A researcher wants to separate the intended purposes of these programs from their measured results.~The researcher has access to government statements, records of the amounts actually distributed and national production statistics. Several countries experienced some economic recovery even before the first shipments arrived.",
+  "label": "Two policy goals  /  Historical summaries",
+  "rows": [],
+  "q": "Which evidence would best test whether the recovery program contributed to industrial growth?",
+  "choices": [
+   "Output trends before and after aid in similar regions receiving different levels of support",
+   "The output of aid recipients after the program compared with their own recovery targets",
+   "The total assistance promised by the program compared with the amount delivered",
+   "The share of transport projects receiving funds compared with projects requesting them"
+  ],
+  "correct": 0,
+  "why": "Before-and-after comparisons with similar regions help separate aid from wider recovery. Funding and project shares measure delivery. Meeting a target alone cannot identify what growth would have occurred without aid.",
+  "clue": "measured results • production",
+  "oral": [
+   "Could the program have a clear goal but uncertain results?",
+   "Yes. A speech can establish a purpose. Production records help test whether the economy recovered."
+  ]
+ },
+ {
+  "title": "A territory decides",
+  "kind": "text",
+  "body": "The 1854 act left the slavery question in the new territories to settlers under popular sovereignty. Supporters argued that local choice would quiet sectional conflict. Opponents warned that the rule would give rival groups a reason to rush into a territory and control the outcome. In Kansas, proslavery and antislavery groups competed over elections and rival governments emerged.~Newspapers printed accounts of the voting and publicized plans to settle the territory. Census returns later documented an increase in residents but did not record their reasons for moving.",
+  "label": "Kansas–Nebraska Act  /  Historical interpretation",
+  "rows": [],
+  "q": "Which development most directly supports the prediction made by opponents of the Kansas–Nebraska Act?",
+  "choices": [
+   "Supporters argued that territorial settlers should choose local policy.",
+   "Congress created civil governments for the two newly organized territories.",
+   "National legislators debated slavery before passage of the measure.",
+   "Opposing groups organized to influence elections in the same territory."
+  ],
+  "correct": 3,
+  "why": "The opponents predicted competition for local control. Rival organizing illustrates that effect. Creating governments describes the law, advocacy describes its purpose and earlier debate precedes the proposed cause.",
+  "clue": "reason to rush • control the outcome",
+  "oral": [
+   "Could a settler have both economic and political reasons to move?",
+   "Yes. Look for letters mentioning both. A single reason given by one writer cannot explain every settler."
+  ]
+ },
+ {
+  "title": "A territory decides",
+  "kind": "text",
+  "body": "The 1854 act left the slavery question in the new territories to settlers under popular sovereignty. Supporters argued that local choice would quiet sectional conflict. Opponents warned that the rule would give rival groups a reason to rush into a territory and control the outcome. In Kansas, proslavery and antislavery groups competed over elections and rival governments emerged.~Newspapers printed accounts of the voting and publicized plans to settle the territory. Census returns later documented an increase in residents but did not record their reasons for moving.",
+  "label": "Kansas–Nebraska Act  /  Historical interpretation",
+  "rows": [],
+  "q": "Which evidence would best distinguish political motives for settlement from economic ones?",
+  "choices": [
+   "Population totals for each settlement recorded immediately after the election",
+   "Farm production figures from counties settled by competing groups",
+   "Letters written before departure comparing prospects for work with plans to vote on slavery",
+   "Election returns from districts with the largest increases in population"
+  ],
+  "correct": 2,
+  "why": "Letters can identify the same person’s motives before moving. Population and returns show patterns without individual intent. Farm production describes a later economic result.",
+  "clue": "why • before departure",
+  "oral": [
+   "Could a settler have both economic and political reasons to move?",
+   "Yes. Look for letters mentioning both. A single reason given by one writer cannot explain every settler."
+  ]
+ },
+ {
+  "title": "A report on water quality",
+  "kind": "line",
+  "body": "An editor writes that pollution fell in 2018 because a smaller share of respondents named water protection their highest priority.~The same survey question was asked each year. Respondents could select one issue as their highest priority. The survey did not ask them to report contaminant concentrations.",
+  "label": "Respondents naming water their top priority (%)",
+  "rows": [
+   [
+    "2016",
+    "20"
+   ],
+   [
+    "2017",
+    "35"
+   ],
+   [
+    "2018",
+    "28"
+   ],
+   [
+    "2019",
+    "30"
+   ]
+  ],
+  "q": "Which comparison correctly describes the change from 2017 to 2018?",
+  "choices": [
+   "The share fell by 20 percentage points, a relative decline of 25%.",
+   "The share fell by 7 percentage points, a relative decline of 25%.",
+   "The share fell by 7 percentage points, a relative decline of 20%.",
+   "The share fell by 7%, a drop of 20 percentage points."
+  ],
+  "correct": 2,
+  "why": "Subtract 28 from 35 to get seven points. Divide seven by the starting 35 to get 20%. Dividing by the ending 28 produces 25%. The other options interchange points and relative change.",
+  "clue": "percentage points • relative",
+  "oral": [
+   "What would a fall from 40% to 30% mean in both units?",
+   "A decrease of 10 percentage points or 25% relative to 40. Ask her to show the division."
+  ]
+ },
+ {
+  "title": "A report on water quality",
+  "kind": "line",
+  "body": "An editor writes that pollution fell in 2018 because a smaller share of respondents named water protection their highest priority.~The same survey question was asked each year. Respondents could select one issue as their highest priority. The survey did not ask them to report contaminant concentrations.",
+  "label": "Respondents naming water their top priority (%)",
+  "rows": [
+   [
+    "2016",
+    "20"
+   ],
+   [
+    "2017",
+    "35"
+   ],
+   [
+    "2018",
+    "28"
+   ],
+   [
+    "2019",
+    "30"
+   ]
+  ],
+  "q": "What additional evidence would best test the editor’s claim about pollution itself?",
+  "choices": [
+   "The percentage of each year’s budget devoted to water treatment",
+   "A breakdown of respondents by their distance from the river",
+   "A larger sample answering the same priority question in both years",
+   "Comparable measurements of contaminants at the same sites in both years"
+  ],
+  "correct": 3,
+  "why": "Only direct measurements address pollution levels. A larger or geographically detailed survey improves evidence about opinion. Budget shares describe resources, which may change without improving water quality.",
+  "clue": "pollution • respondents",
+  "oral": [
+   "What would a fall from 40% to 30% mean in both units?",
+   "A decrease of 10 percentage points or 25% relative to 40. Ask her to show the division."
+  ]
+ },
+ {
+  "title": "Two accounts of movement",
+  "kind": "table",
+  "body": "Each year researchers interviewed 100 recent arrivals in the same city. Each named one main reason for choosing it. A historian suggests that letters from relatives could have shaped even decisions recorded under employment.",
+  "label": "Main reason for choosing the city",
+  "rows": [
+   [
+    "Reason named first",
+    "Year 1",
+    "Year 2"
+   ],
+   [
+    "Work",
+    "45",
+    "60"
+   ],
+   [
+    "Family",
+    "35",
+    "30"
+   ],
+   [
+    "Housing",
+    "20",
+    "10"
+   ]
+  ],
+  "q": "Which conclusion requires the fewest assumptions about the change between the surveys?",
+  "choices": [
+   "The number arriving in the city for work increased by 15 people.",
+   "Employment opportunities increased by one third in the city.",
+   "The share receiving any family assistance fell by five percentage points.",
+   "The share naming work first rose by 15 percentage points."
+  ],
+  "correct": 3,
+  "why": "With 100 responses per year, 60 minus 45 is 15 percentage points. This is a sample of stated main reasons. It cannot count jobs, secondary family assistance or all arrivals.",
+  "clue": "named first • 100",
+  "oral": [
+   "If work was named first, what other influence could still matter?",
+   "Relatives might have provided job leads. A first-choice survey hides secondary reasons."
+  ]
+ },
+ {
+  "title": "Two accounts of movement",
+  "kind": "table",
+  "body": "Each year researchers interviewed 100 recent arrivals in the same city. Each named one main reason for choosing it. A historian suggests that letters from relatives could have shaped even decisions recorded under employment.",
+  "label": "Main reason for choosing the city",
+  "rows": [
+   [
+    "Reason named first",
+    "Year 1",
+    "Year 2"
+   ],
+   [
+    "Work",
+    "45",
+    "60"
+   ],
+   [
+    "Family",
+    "35",
+    "30"
+   ],
+   [
+    "Housing",
+    "20",
+    "10"
+   ]
+  ],
+  "q": "Which addition to the survey would best test whether relatives influenced decisions classified under work?",
+  "choices": [
+   "Compare wages earned after arrival by those naming work and housing.",
+   "Ask people who named family whether their relatives lived near factories.",
+   "Count job notices in the destination city’s newspapers before each survey.",
+   "Ask people who named work how they learned of jobs before moving."
+  ],
+  "correct": 3,
+  "why": "The historian’s claim concerns family information reaching work respondents before the move. Family respondents form a different group, notices show availability and later pay gives outcomes rather than information sources.",
+  "clue": "letters • learned",
+  "oral": [
+   "If work was named first, what other influence could still matter?",
+   "Relatives might have provided job leads. A first-choice survey hides secondary reasons."
+  ]
+ },
+ {
+  "title": "A change in voting rights",
+  "kind": "bar",
+  "body": "The Twenty-Sixth Amendment protects citizens aged eighteen or older against denial of voting rights on account of age. In a later survey, A represents ages 18–24, B ages 25–44 and C ages 45 and over. All values refer to eligible citizens.~The survey reports percentages within age groups. It does not give group sizes or track whether the people registered actually cast ballots.",
+  "label": "Registration within each age group (%)",
+  "rows": [
+   [
+    "Group A",
+    "38"
+   ],
+   [
+    "Group B",
+    "52"
+   ],
+   [
+    "Group C",
+    "66"
+   ]
+  ],
+  "q": "Which statement about the youngest group is justified by the amendment and the survey together?",
+  "choices": [
+   "Its lower registration rate shows that fewer members voted than in the oldest group.",
+   "Its members were protected against age-based exclusion even though its registration rate was lowest.",
+   "Its members were protected by the amendment and therefore registered in the largest numbers.",
+   "Its lower registration rate establishes that officials denied registration on account of age."
+  ],
+  "correct": 1,
+  "why": "A right concerns eligibility. Registration measures participation in one step. The bars do not reveal totals, discriminatory causes or actual ballots cast.",
+  "clue": "registration • legal right",
+  "oral": [
+   "What would a rate of 66% mean in a group of 50?",
+   "33 registered citizens. Ask whether the chart reveals how many of those actually voted."
+  ]
+ },
+ {
+  "title": "A change in voting rights",
+  "kind": "bar",
+  "body": "The Twenty-Sixth Amendment protects citizens aged eighteen or older against denial of voting rights on account of age. In a later survey, A represents ages 18–24, B ages 25–44 and C ages 45 and over. All values refer to eligible citizens.~The survey reports percentages within age groups. It does not give group sizes or track whether the people registered actually cast ballots.",
+  "label": "Registration within each age group (%)",
+  "rows": [
+   [
+    "Group A",
+    "38"
+   ],
+   [
+    "Group B",
+    "52"
+   ],
+   [
+    "Group C",
+    "66"
+   ]
+  ],
+  "q": "Which additional figures would establish whether more members of group C than group A were registered?",
+  "choices": [
+   "The eligible population in each of the two groups",
+   "The number of years since the amendment was adopted",
+   "The percentage of registered adults who voted in each group",
+   "The total number of eligible citizens across all three groups"
+  ],
+  "correct": 0,
+  "why": "Compare 0.66 times the eligible C population with 0.38 times the eligible A population. A combined population hides group sizes. Turnout and dates cannot supply those bases.",
+  "clue": "more members • group C than group A • eligible",
+  "oral": [
+   "What would a rate of 66% mean in a group of 50?",
+   "33 registered citizens. Ask whether the chart reveals how many of those actually voted."
+  ]
+ },
+ {
+  "title": "After a price change",
+  "kind": "table",
+  "body": "A borrower says, “Prices fell, so my fixed payment must be easier to manage.” A counselor asks whether the share of pay devoted to the loan changed. A lower price index means the same basket of goods costs less.",
+  "label": "Household records",
+  "rows": [
+   [
+    "Month",
+    "Monthly pay",
+    "Loan payment",
+    "Price index"
+   ],
+   [
+    "March",
+    "$1500",
+    "$300",
+    "100"
+   ],
+   [
+    "June",
+    "$1200",
+    "$300",
+    "90"
+   ]
+  ],
+  "q": "Which comparison best evaluates the borrower’s claim using the counselor’s measure?",
+  "choices": [
+   "The payment remained at 20% of income because the dollar amount was unchanged.",
+   "The payment rose by 5% relative to its original share because earnings fell.",
+   "The payment rose from 20% to 25% of income, despite the decline in prices.",
+   "The payment fell by 10% of income because the price index fell by ten points."
+  ],
+  "correct": 2,
+  "why": "Divide 300 by 1,500 and by 1,200. The change is five percentage points or 25% relative to the original 20%. The index describes goods, and the fixed dollar amount still consumes a larger share.",
+  "clue": "share of pay",
+  "oral": [
+   "What monthly pay would make a $300 payment exactly 15% of earnings?",
+   "$2,000. Divide 300 by 0.15 or check by multiplying 2,000 by 0.15."
+  ]
+ },
+ {
+  "title": "After a price change",
+  "kind": "table",
+  "body": "A borrower says, “Prices fell, so my fixed payment must be easier to manage.” A counselor asks whether the share of pay devoted to the loan changed. A lower price index means the same basket of goods costs less.",
+  "label": "Household records",
+  "rows": [
+   [
+    "Month",
+    "Monthly pay",
+    "Loan payment",
+    "Price index"
+   ],
+   [
+    "March",
+    "$1500",
+    "$300",
+    "100"
+   ],
+   [
+    "June",
+    "$1200",
+    "$300",
+    "90"
+   ]
+  ],
+  "q": "Which revised June record would put the payment strictly below its March share of earnings?",
+  "choices": [
+   "Pay of $1,600 and a payment of $300",
+   "Pay of $1,350 and a payment of $280",
+   "Pay of $1,500 and a payment of $300",
+   "Pay of $1,200 and a payment of $240"
+  ],
+  "correct": 0,
+  "why": "March is 20%. The $1,600 record gives 18.75%. Both $300 on $1,500 and $240 on $1,200 equal the cutoff. $280 on $1,350 is about 20.74%.",
+  "clue": "strictly below • March share of earnings",
+  "oral": [
+   "What monthly pay would make a $300 payment exactly 15% of earnings?",
+   "$2,000. Divide 300 by 0.15 or check by multiplying 2,000 by 0.15."
+  ]
+ },
+ {
+  "title": "Testing a headline",
+  "kind": "table",
+  "body": "A coastal survey team doubles its observation time. A headline reads “More animals per hour.” The editor wants a correction that preserves everything the records establish without making a claim about the total animal population.~The earlier and later surveys used the same sites and counting procedures. Researchers counted sightings, so an animal seen on more than one visit could appear repeatedly in the records.",
+  "label": "A final check on units",
+  "rows": [
+   [
+    "Survey",
+    "Observer hours",
+    "Sightings"
+   ],
+   [
+    "Earlier",
+    "25",
+    "100"
+   ],
+   [
+    "Later",
+    "50",
+    "180"
+   ]
+  ],
+  "q": "Which headline uses both measures correctly without overstating what was observed?",
+  "choices": [
+   "The animal population fell 10% while recorded sightings rose 80%.",
+   "Sightings rose 80% while sightings per hour fell 10%.",
+   "Sightings rose 80% while sightings per hour fell 20%.",
+   "The animal population grew 80% while sightings per hour doubled."
+  ],
+  "correct": 1,
+  "why": "Sightings rose by 80 on a base of 100. The rate moved from 4 to 3.6, a drop of 0.4 divided by 4, or 10%. Hours doubled. Neither count proves the true population.",
+  "clue": "per hour • doubles",
+  "oral": [
+   "Could fewer sightings per hour prove that the population fell?",
+   "No. Weather or visibility could affect detection. Ask for a comparison under similar observation conditions."
+  ]
+ },
+ {
+  "title": "Testing a headline",
+  "kind": "table",
+  "body": "A coastal survey team doubles its observation time. A headline reads “More animals per hour.” The editor wants a correction that preserves everything the records establish without making a claim about the total animal population.~The earlier and later surveys used the same sites and counting procedures. Researchers counted sightings, so an animal seen on more than one visit could appear repeatedly in the records.",
+  "label": "A final check on units",
+  "rows": [
+   [
+    "Survey",
+    "Observer hours",
+    "Sightings"
+   ],
+   [
+    "Earlier",
+    "25",
+    "100"
+   ],
+   [
+    "Later",
+    "50",
+    "180"
+   ]
+  ],
+  "q": "Keeping the later observation time fixed, how many additional sightings would have matched the earlier hourly rate?",
+  "choices": [
+   "80",
+   "20",
+   "40",
+   "18"
+  ],
+  "correct": 1,
+  "why": "The target is 4 times 50, or 200. Subtract 180 to get 20. Adding 10% of the later total gives 18 using the wrong base. Forty doubles the gap again, and 80 is the change in raw counts.",
+  "clue": "earlier rate • how many more",
+  "oral": [
+   "Could fewer sightings per hour prove that the population fell?",
+   "No. Weather or visibility could affect detection. Ask for a comparison under similar observation conditions."
+  ]
+ }
+];
+const $=s=>document.querySelector(s),panel=$('dialog'),calc=$('#calc'),names=['Read the data','Compare arguments','Weigh the evidence'],bounds=[0,20,44,60],letters='ABCD',id='smlGuidedPublic.1'
+let S={at:0,mem:{},last:{}},saved=true
+try{S=JSON.parse(localStorage.getItem(id))||S}catch{saved=false}
+function save(){try{localStorage.setItem(id,JSON.stringify(S))}catch{saved=false}}
+function range(day){return bank.map((_,i)=>i).slice(bounds[day],bounds[day+1])}
+const state=i=>S.mem[i]??={},dayOf=i=>i<20?0:i<44?1:2,done=i=>state(i).locked,wrong=i=>done(i)&&state(i).pick!==bank[i].correct
+function go(i){if(!bank[i])return;calc.hidden=true;panel.close();S.at=i;S.last[dayOf(i)]=i;save();draw();window.scrollTo(0,0)}
+function chart(d){
+let r=d.rows,html='',colors=['#14496e','#09827b','#c67829','#8897ac']
+if(d.kind==='text')return ''
+if(d.kind==='table')html='<table>'+r.map((row,i)=>'<tr>'+row.map(v=>i?'<td>'+(/^[0-9]{5,}$/.test(v)?Number(v).toLocaleString('en-US'):v)+'</td>':'<th>'+v+'</th>').join('')+'</tr>').join('')+'</table>'
+else{
+let max=Math.max(...r.map(x=>+x[1])),ang=0
+if(d.kind==='line')for(let n=0;n<=40;n+=10)html+='<path d="M45 '+(165-n*3.55)+'h400" stroke="#cbdde4"/><text x="9" y="'+(170-n*3.55)+'">'+n+'</text>'
+r.forEach(([k,v],i)=>{
+let y=30+i*44,x=64+i*119,h=165-v*3.55
+if(d.kind==='bar')html+=`<text x="0" y="${y}">${k}</text><rect x="108" y="${y-17}" width="${v/max*270}" height="22" rx="2" fill="#197677"/><text x="${115+v/max*270}" y="${y}">${Number(v).toLocaleString('en-US')}</text>`
+if(d.kind==='line')html+=`${i?'<path stroke="#08736d" stroke-width="3" d="M'+(x-119)+' '+(165-r[i-1][1]*3.55)+'L'+x+' '+h+'"/>':''}<circle cx="${x}" cy="${h}" r="5" fill="#08736d"/><text x="${x-10}" y="${h-10}">${v}</text><text x="${x-20}" y="191">${k}</text>`
+if(d.kind==='pie'){html+=`<circle transform="rotate(-90 110 100)" cx="110" cy="100" r="59" fill="none" stroke="${colors[i]}" stroke-width="57" pathLength="100" stroke-dasharray="${v} ${100-v}" stroke-dashoffset="-${ang}"/><rect x="240" y="${y-10}" width="15" height="15" fill="${colors[i]}"/><text x="270" y="${y+3}">${k}   ${v}%</text>`;ang+=+v}
+})
+html='<svg role="img" aria-label="'+r.map(x=>x.join(' ')).join(', ')+'" viewBox="0 0 465 200" font-size="16" fill="#163856">'+html+'</svg>'
+}
+return '<figure><figcaption>'+d.label+'</figcaption>'+html+'<small>Illustrative data</small></figure>'}
+function draw(){
+let i=S.at,d=bank[i],m=state(i),day=dayOf(i),ids=range(day),n=ids.filter(done).length
+$('nav').innerHTML=names.map((s,k)=>`<button class="${day===k?'on':''}" onclick="go(S.last[${k}]??bounds[${k}])">Day ${k+1}<span class=wide> · ${s}</span></button>`).join('')+'<span class=space></span><span class=muted>'+Math.round(100*n/ids.length)+'% complete · '+(saved?'Saved on this device':'Session only')+'</span>'
+$('#bar').style.width=100*n/ids.length+'%'
+$('main').innerHTML=`<article><div class=row><span class=tag>${d.kind==='text'?'Source':'Exhibit'}</span><span class=space></span><button onmousedown="event.preventDefault()" onclick="highlight()">Highlight</button><button onclick="state(S.at).marks=[];save();draw()">Clear marks</button></div><h1>${d.title}</h1>${d.kind==='text'?'<small>'+d.label+'</small>':''}<div id=reading>${d.body.split('~').map(s=>'<p>'+s.trim()+'</p>').join('')}</div>${chart(d)}${d.title==="Returning a bill"?'<figure><svg viewBox="0 0 440 164" role="img" aria-label="A large veto stamp beside an open door marked two thirds in each house"><rect x="15" y="46" width="190" height="66" fill="#fff4ec" stroke="#973b20" stroke-width="5" transform="rotate(-10 110 79)"/><text x="110" y="97" text-anchor="middle" fill="#973b20" font-size="50" font-weight="bold" transform="rotate(-10 110 79)">VETO</text><path d="M277 140V52H362V140" stroke="#193954" stroke-width="5" fill="#f8eaca"/><path d="M362 52L415 35V150L362 140Z" fill="#42738b"/><text x="320" y="17" text-anchor="middle" font-weight="bold">TWO THIRDS</text><text x="320" y="37" text-anchor="middle">IN EACH HOUSE</text></svg><center>The door remains open.</center></figure>':''}<small id=help>Select text in the passage, then choose Highlight.</small></article>
+<aside><div class=row><span class=tag>Choose one answer</span><span class=space></span><button class="${m.flag?'flag':''}" onclick="state(S.at).flag=!state(S.at).flag;save();draw()">⚑ ${m.flag?'Flagged':'Flag'}</button></div><h2>${d.q}</h2>
+${d.choices.map((s,k)=>`<button aria-pressed="${k===m.pick}" class="opt ${k===m.pick?'sel':''} ${m.locked?k===d.correct?'yes':k===m.pick?'no':'':''}" ${m.locked?'disabled':''} onclick="choose(${k})"><b>${letters[k]}</b>${s}</button>`).join('')}
+<details ${m.note?'open':''}><summary>Explain your choice · optional</summary><textarea rows=2 placeholder="Which words or figures support your answer?" oninput="state(S.at).note=this.value;save()"></textarea></details>
+${m.locked?`<div class=feedback tabindex="-1"><b>${wrong(i)?'Review your choice':'Correct'} · ${letters[d.correct]}</b><p>${d.choices[d.correct]}</p><div class=tag>Key words & evidence</div><p>${d.clue}</p><div class=tag>Why this answer fits</div><p>${d.why}</p>${i%2?'<details><summary>Discuss together</summary>'+d.oral[0]+'<details><summary>Teacher explanation</summary>'+d.oral[1]+'</details></details>':''}<button onclick="retry()">Try again</button></div>`:'<small>Discuss your evidence before checking. You can change your choice until then.</small>'}</aside>`
+$('textarea').value=m.note||''
+for(let p of document.querySelectorAll('#reading p')){let text=p.textContent;for(let val of m.marks||[])if(text.includes(val)){let walker=document.createTreeWalker(p,4),node;while(node=walker.nextNode()){let index=node.data.indexOf(val);if(index<0)continue;let range=document.createRange();range.setStart(node,index);range.setEnd(node,index+val.length);range.surroundContents(document.createElement('mark'));break}}}
+$('footer div').innerHTML=`<button onclick="go(S.at-1)" ${!i?'disabled':''}>‹ Back</button><span class=space></span>${!m.locked?'<button onclick="next()">Skip</button><button class=primary onclick="check()" '+(m.pick==null?'disabled':'')+'>Check answer</button>':'<button class=primary onclick="next()">'+(i===bounds[day+1]-1?'Day review':'Continue ›')+'</button>'}`
+}
+function highlight(){let s=getSelection(),t=s.toString().trim();if(t&&$('#reading').contains(s.anchorNode)&&$('#reading').contains(s.focusNode)&&s.anchorNode.parentElement.closest('p')===s.focusNode.parentElement.closest('p')){(state(S.at).marks??=[]).push(t);save();draw()}else $('#help').textContent='Select a phrase within one paragraph first.'}
+function choose(k){let m=state(S.at);if(m.locked)return;m.pick=k;save();document.querySelectorAll('.opt').forEach((b,i)=>{b.classList.toggle('sel',i===k);b.setAttribute('aria-pressed',i===k)});$('footer .primary').disabled=false}
+function check(){let m=state(S.at);if(m.pick==null)return;m.first??=m.pick;m.locked=true;save();draw();$('.feedback').scrollIntoView({block:'center'})}
+function next(){if(bounds.includes(S.at+1))review();else go(S.at+1)}
+function retry(){let m=state(S.at);delete m.pick;m.locked=false;save();draw();$('aside').scrollIntoView()}
+function review(filter='all'){
+let day=dayOf(S.at),ids=range(day),attempts=ids.filter(i=>state(i).first!=null),correct=attempts.filter(i=>state(i).first===bank[i].correct).length
+let list=ids.filter(i=>filter==='all'||(filter==='miss'?wrong(i):filter==='open'?!done(i):state(i).flag))
+panel.innerHTML=`<div class=row><b>Day ${day+1} · ${names[day]}</b><span class=space></span><button onclick="panel.close()">Close</button></div><p>First try · ${correct} correct out of ${attempts.length} checked</p><div class=row><select aria-label="Filter" onchange="review(this.value)"><option value=all>All topics</option><option value=miss>Needs another try</option><option value=open>Unchecked</option><option value=flag>Flagged</option></select>${day<2?'<button onclick="go('+bounds[day+1]+')">Next day ›</button>':''}<button onclick="resetDay()">Reset day</button></div><p class=muted>Choose any prompt to return to it. Retrying keeps your first result.</p>${list.map(i=>'<button class=jump onclick="go('+i+')"><small>'+(state(i).flag?'⚑ ':'')+bank[i].title+' · '+(!done(i)?'Unchecked':wrong(i)?'Retry':'Correct')+'</small><br>'+bank[i].q+'</button>').join('')||'No prompts in this group.'}`
+$('select').value=filter;if(!panel.open)panel.showModal();panel.scrollTop=0}
+function resetDay(){let day=dayOf(S.at);if(confirm('Clear answers, notes and flags for this day?')){range(day).forEach(i=>delete S.mem[i]);go(bounds[day])}}
+let current='0',left=null,op=null,replace=true
+function press(k){if(k==='C'){current='0';left=op=null;replace=true}else if(/[0-9.]/.test(k)){if(replace||current==='Error'){current='0';replace=false}if(k==='.'&&current.includes('.'))return;current=current==='0'&&k!=='.'?k:current+k}else{let v=Number(current);if(op&&!replace)v=op==='+'?left+v:op==='−'?left-v:op==='×'?left*v:left/v;current=Number.isFinite(v)?String(+v.toPrecision(12)):'Error';left=v;replace=true;op=k==='='?null:k}$('output').textContent=current}
+for(let k of '789÷456×123−0.C+=')$('#calc section').insertAdjacentHTML('beforeend','<button onclick="press(this.textContent)">'+k+'</button>')
+draw()
+</script></html>
