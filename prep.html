@@ -4,7 +4,7 @@
 @media(max-width:800px){main{grid-template-columns:100%;margin-top:10px;margin-bottom:120px}article{border:0;border-bottom:1px solid #d1dee6}nav{gap:3px}nav button,header button,footer button{font-size:13px;padding:8px}header b{font-size:15px}footer>div{gap:5px}.wide{display:none}figure{padding:8px}table{font-size:12px}th,td{padding:9px 3px}header>div{gap:6px}nav .muted{width:100%}h1{font-size:24px}}
 </style>
 <header><div><a href="./" style="color:white;text-decoration:none" aria-label="Return to all GED practice"><strong>SML</strong></a><b>Social Studies <span class=wide>· Three-day preparation</span></b><span class=space></span><button onclick="document.body.classList.toggle('big')" aria-label="Change text size">Aa</button><button onclick="calc.hidden=!calc.hidden">Calculator</button><a href="./" style="color:white;font-size:14px">All tests</a><button onclick="review()">Review</button></div></header>
-<nav></nav><div class=track><div id=bar></div></div><details id="guide" style="max-width:1150px;margin:12px auto;padding:10px 20px;background:#e0f1ee;color:#114b50"></details><main></main><footer><div></div></footer><dialog id=panel></dialog><div hidden id=calc><div class=row><b>Calculator</b><span class=space></span><button onclick="calc.hidden=true">Close</button></div><output>0</output><section></section></div>
+<nav></nav><div class=track><div id=bar></div></div><main></main><footer><div></div></footer><dialog id=panel></dialog><div hidden id=calc><div class=row><b>Calculator</b><span class=space></span><button onclick="calc.hidden=true">Close</button></div><output>0</output><section></section></div>
 <script>
 const bank=[
  {
@@ -1100,16 +1100,6 @@ return '<figure><figcaption>'+d.label+'</figcaption>'+html+'<small>Illustrative 
 function draw(){
 let i=S.at,d=bank[i],m=state(i),day=dayOf(i),ids=range(day),n=ids.filter(done).length
 $('nav').innerHTML=names.map((s,k)=>`<button class="${day===k?'on':''}" onclick="go(S.last[${k}]??bounds[${k}])">Day ${k+1}<span class=wide> · ${s}</span></button>`).join('')+'<span class=space></span><span class=muted>'+Math.round(100*n/ids.length)+'% complete · '+(saved?'Saved on this device':'Session only')+'</span>'
-let guide=$('#guide')
-if(guide.day!==day){
-guide.day=day
-guide.open=n===0
-guide.innerHTML='<summary>Day '+(day+1)+' coaching plan · '+['60 minutes','50 minutes','30 minutes'][day]+'</summary><p>'+[
-'5 min together · Say the unit and the base before calculating. A move from 40% to 50% is 10 percentage points, or 10 ÷ 40 = 25% growth. Then spend 35 min on seven pairs. Use the final 20 min to redo flagged items and explain what each number measures.',
-'5 min together · Turn the task into a short instruction. For “both authors,” find a phrase from each. For “weakens,” name the assumption first. Spend 30 min on six pairs, then 15 min defending your choices aloud. Explain why the closest alternative fails.',
-'12 min independently · Work through three pairs. Write a reason before checking each answer. Spend 13 min reviewing uncertain choices together, then 5 min recalling the habits you will use tomorrow. Finish early if you feel ready.'
-][day]+'</p><small>Flag guesses even if correct. Open Discuss together after the second answer in each pair. Progress stays in this browser.</small>'
-}
 $('#bar').style.width=100*n/ids.length+'%'
 $('main').innerHTML=`<article><div class=row><span class=tag>${d.kind==='text'?'Source':'Exhibit'}</span><span class=space></span><button onmousedown="event.preventDefault()" onclick="highlight()">Highlight</button><button onclick="state(S.at).marks=[];save();draw()">Clear marks</button></div><h1>${d.title}</h1>${d.kind==='text'?'<small>'+d.label+'</small>':''}<div id=reading>${d.body.split('~').map(s=>'<p>'+s.trim()+'</p>').join('')}</div>${chart(d)}${d.title==="Returning a bill"?'<figure><svg viewBox="0 0 440 164" role="img" aria-label="A large veto stamp beside an open door marked two thirds in each house"><rect x="15" y="46" width="190" height="66" fill="#fff4ec" stroke="#973b20" stroke-width="5" transform="rotate(-10 110 79)"/><text x="110" y="97" text-anchor="middle" fill="#973b20" font-size="50" font-weight="bold" transform="rotate(-10 110 79)">VETO</text><path d="M277 140V52H362V140" stroke="#193954" stroke-width="5" fill="#f8eaca"/><path d="M362 52L415 35V150L362 140Z" fill="#42738b"/><text x="320" y="17" text-anchor="middle" font-weight="bold">TWO THIRDS</text><text x="320" y="37" text-anchor="middle">IN EACH HOUSE</text></svg><center>The door remains open.</center></figure>':''}<small id=help>Select text in the passage, then choose Highlight.</small></article>
 <aside><div class=row><span class=tag>Choose one answer</span><span class=space></span><button class="${m.flag?'flag':''}" onclick="state(S.at).flag=!state(S.at).flag;save();draw()">⚑ ${m.flag?'Flagged':'Flag'}</button></div><h2>${d.q}</h2>
